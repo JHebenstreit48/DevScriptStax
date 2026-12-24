@@ -1,65 +1,15 @@
 import type { Subpage } from '@/types/navigation';
 
+import Types from '@/navigation/individual/modularized/Languages/TypeScript/Advanced/types';
+import Generics from '@/navigation/individual/modularized/Languages/TypeScript/Advanced/generics';
+import BestPractices from '@/navigation/individual/modularized/Languages/TypeScript/Advanced/bestPractices';
+
 const Advanced: Subpage = {
   name: 'Advanced',
   subpages: [
-    {
-      name: 'Types & Guards',
-      subpages: [
-        {
-          name: 'Union & Intersection Types',
-          path: '/typescript/advanced/types/union-intersection',
-        },
-        {
-          name: 'Guards & Assertions',
-          path: '/typescript/advanced/types/guards-assertions',
-        },
-      ],
-    },
-    {
-      name: 'Generics & Utility Types',
-      subpages: [
-        {
-          name: 'Component & Function Generics',
-          path: '/typescript/advanced/generics/component-function',
-        },
-        {
-          name: 'Built-in Utility Types',
-          path: '/typescript/advanced/generics/utilities',
-        },
-      ],
-    },
-    {
-      name: 'Best Practices',
-      subpages: [
-        {
-          name: 'Tooling/Config',
-          subpages: [
-            {
-              name: 'Linting/Strict',
-              path: '/typescript/advanced/best-practices/tooling/lintingstrict',
-            },
-            {
-              name: 'Organization',
-              path: '/typescript/advanced/best-practices/tooling/organization',
-            },
-          ],
-        },
-        {
-          name: 'Patterns/Style',
-          subpages: [
-            {
-              name: 'Naming, Modularity, Conventions',
-              path: '/typescript/advanced/best-practices/patterns/naming-conventions',
-            },
-            {
-              name: 'Errors',
-              path: '/typescript/advanced/best-practices/patterns/error-handling',
-            },
-          ],
-        },
-      ],
-    },
+    Types,
+    Generics,
+    BestPractices,
   ],
 };
 

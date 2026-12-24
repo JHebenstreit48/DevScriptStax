@@ -1,87 +1,22 @@
 import type { Subpage } from '@/types/navigation';
 
+import LinkStack from '@/navigation/individual/modularized/BackEnd/GraphQLAndApollo/Apollo/ApolloClient/Advanced/linkStack';
+import CachePolicies from '@/navigation/individual/modularized/BackEnd/GraphQLAndApollo/Apollo/ApolloClient/Advanced/cachePolicies';
+import Pagination from '@/navigation/individual/modularized/BackEnd/GraphQLAndApollo/Apollo/ApolloClient/Advanced/pagination';
+import ErrorsRetry from '@/navigation/individual/modularized/BackEnd/GraphQLAndApollo/Apollo/ApolloClient/Advanced/errorsRetry';
+import SubscriptionsTransport from '@/navigation/individual/modularized/BackEnd/GraphQLAndApollo/Apollo/ApolloClient/Advanced/subscriptionsTransport';
+import Tooling from '@/navigation/individual/modularized/BackEnd/GraphQLAndApollo/Apollo/ApolloClient/Advanced/tooling';
+
 const ClientAdvanced: Subpage = {
-  name: "Advanced",
+  name: 'Advanced',
   subpages: [
-    {
-      name: "Link Stack",
-      subpages: [
-        {
-          name: "HttpLink & Split",
-          path: "/apollo/client/advanced/link-stack/http-split"
-        },
-        {
-          name: "AuthLink & Context",
-          path: "/apollo/client/advanced/link-stack/auth-context"
-        }
-      ]
-    },
-    {
-      name: "Cache & Policies",
-      subpages: [
-        {
-          name: "Fetch Policies",
-          path: "/apollo/client/advanced/cache-policies/fetch-policies"
-        },
-        {
-          name: "Field Policies",
-          path: "/apollo/client/advanced/cache-policies/field-policies"
-        }
-      ]
-    },
-    {
-      name: "Pagination",
-      subpages: [
-        {
-          name: "Offset",
-          path: "/apollo/client/advanced/pagination/offset"
-        },
-        {
-          name: "Cursor/Relay",
-          path: "/apollo/client/advanced/pagination/cursor-relay"
-        }
-      ]
-    },
-    {
-      name: "Errors & Retry",
-      subpages: [
-        {
-          name: "Error Handling",
-          path: "/apollo/client/advanced/errors-retry/error-handling"
-        },
-        {
-          name: "Retry Link",
-          path: "/apollo/client/advanced/errors-retry/retry-link"
-        }
-      ]
-    },
-    {
-      name: "Subscriptions Transport",
-      subpages: [
-        {
-          name: "WebSocket Link",
-          path: "/apollo/client/advanced/subscriptions-transport/websocket-link"
-        },
-        {
-          name: "SSE Link",
-          path: "/apollo/client/advanced/subscriptions-transport/sse-link"
-        }
-      ]
-    },
-    {
-      name: "Tooling",
-      subpages: [
-        {
-          name: "Codegen",
-          path: "/apollo/client/advanced/tooling/codegen"
-        },
-        {
-          name: "DevTools",
-          path: "/apollo/client/advanced/tooling/devtools"
-        }
-      ]
-    }
-  ]
+    LinkStack,
+    CachePolicies,
+    Pagination,
+    ErrorsRetry,
+    SubscriptionsTransport,
+    Tooling,
+  ],
 };
 
 export default ClientAdvanced;

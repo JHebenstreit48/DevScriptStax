@@ -1,74 +1,20 @@
 import type { Subpage } from '@/types/navigation';
 
+import PluginsReuse from '@/navigation/individual/modularized/toolsAndTesting/Tools/CICD/Jenkins/Advanced/pluginsReuse';
+import AgentsDistributed from '@/navigation/individual/modularized/toolsAndTesting/Tools/CICD/Jenkins/Advanced/agentsDistributed';
+import Security from '@/navigation/individual/modularized/toolsAndTesting/Tools/CICD/Jenkins/Advanced/security';
+import PerfScale from '@/navigation/individual/modularized/toolsAndTesting/Tools/CICD/Jenkins/Advanced/perfScale';
+import DebugTroubleshoot from '@/navigation/individual/modularized/toolsAndTesting/Tools/CICD/Jenkins/Advanced/debugTroubleshoot';
+
 const Advanced: Subpage = {
-  name: "Advanced",
+  name: 'Advanced',
   subpages: [
-    {
-      name: "Plugins & Reuse",
-      subpages: [
-        {
-          name: "Using Plugins",
-          path: "/ci-cd/jenkins/advanced/plugins-reuse/plugins"
-        },
-        {
-          name: "Shared Libraries",
-          path: "/ci-cd/jenkins/advanced/plugins-reuse/shared-libraries"
-        }
-      ]
-    },
-    {
-      name: "Agents & Distributed",
-      subpages: [
-        {
-          name: "Distributed Builds",
-          path: "/ci-cd/jenkins/advanced/agents-distributed/distributed-builds"
-        },
-        {
-          name: "Agents, Nodes & Labels",
-          path: "/ci-cd/jenkins/advanced/agents-distributed/agents-nodes"
-        }
-      ]
-    },
-    {
-      name: "Security",
-      subpages: [
-        {
-          name: "Security & Authentication",
-          path: "/ci-cd/jenkins/advanced/security/security"
-        },
-        {
-          name: "Credentials & Secrets",
-          path: "/ci-cd/jenkins/advanced/security/credentials-secrets"
-        }
-      ]
-    },
-    {
-      name: "Performance & Scale",
-      subpages: [
-        {
-          name: "Performance Optimization",
-          path: "/ci-cd/jenkins/advanced/perf-scale/performance"
-        },
-        {
-          name: "Caching & Artifacts",
-          path: "/ci-cd/jenkins/advanced/perf-scale/caching-artifacts"
-        }
-      ]
-    },
-    {
-      name: "Debug & Troubleshoot",
-      subpages: [
-        {
-          name: "Build Logs & Replay",
-          path: "/ci-cd/jenkins/advanced/debug-troubleshoot/logs-replay"
-        },
-        {
-          name: "Common Failures",
-          path: "/ci-cd/jenkins/advanced/debug-troubleshoot/common-failures"
-        }
-      ]
-    }
-  ]
+    PluginsReuse,
+    AgentsDistributed,
+    Security,
+    PerfScale,
+    DebugTroubleshoot,
+  ],
 };
 
 export default Advanced;

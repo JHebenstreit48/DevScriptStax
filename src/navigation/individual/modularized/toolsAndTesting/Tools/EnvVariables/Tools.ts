@@ -1,48 +1,16 @@
 import type { Subpage } from '@/types/navigation';
 
+import FileLoaders from '@/navigation/individual/modularized/toolsAndTesting/Tools/EnvVariables/Tools/fileLoaders';
+import CLIHelpers from '@/navigation/individual/modularized/toolsAndTesting/Tools/EnvVariables/Tools/cliHelpers';
+import Workflow from '@/navigation/individual/modularized/toolsAndTesting/Tools/EnvVariables/Tools/workflow';
+
 const Tools: Subpage = {
-  name: "Tools",
+  name: 'Tools',
   subpages: [
-    {
-      name: "File Loaders",
-      subpages: [
-        {
-          name: "dotenv",
-          path: "/environment/tools/file-loaders/dotenv"
-        },
-        {
-          name: "dotenv-expand",
-          path: "/environment/tools/file-loaders/dotenv-expand"
-        }
-      ]
-    },
-    {
-      name: "CLI Helpers",
-      subpages: [
-        {
-          name: "cross-env",
-          path: "/environment/tools/cli-helpers/cross-env"
-        },
-        {
-          name: "env-cmd & direnv",
-          path: "/environment/tools/cli-helpers/env-cmd-and-direnv"
-        }
-      ]
-    },
-    {
-      name: "Workflow",
-      subpages: [
-        {
-          name: ".env.example",
-          path: "/environment/tools/workflow/dotenv-example"
-        },
-        {
-          name: "Local Overrides",
-          path: "/environment/tools/workflow/local-overrides"
-        }
-      ]
-    }
-  ]
+    FileLoaders,
+    CLIHelpers,
+    Workflow,
+  ],
 };
 
 export default Tools;

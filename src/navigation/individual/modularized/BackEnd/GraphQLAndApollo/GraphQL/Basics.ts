@@ -1,61 +1,18 @@
 import type { Subpage } from '@/types/navigation';
 
+import Fundamentals from '@/navigation/individual/modularized/BackEnd/GraphQLAndApollo/GraphQL/Basics/fundamentals';
+import Operations from '@/navigation/individual/modularized/BackEnd/GraphQLAndApollo/GraphQL/Basics/operations';
+import SchemaExecution from '@/navigation/individual/modularized/BackEnd/GraphQLAndApollo/GraphQL/Basics/schemaExecution';
+import RealTime from '@/navigation/individual/modularized/BackEnd/GraphQLAndApollo/GraphQL/Basics/realTime';
+
 const Basics: Subpage = {
-  name: "Basics",
+  name: 'Basics',
   subpages: [
-    {
-      name: "Fundamentals",
-      subpages: [
-        {
-          name: "Introduction",
-          path: "/graphql/basics/fundamentals/introduction"
-        },
-        {
-          name: "Key Concepts",
-          path: "/graphql/basics/fundamentals/key-concepts"
-        }
-      ]
-    },
-    {
-      name: "Operations",
-      subpages: [
-        {
-          name: "Queries",
-          path: "/graphql/basics/operations/queries"
-        },
-        {
-          name: "Mutations",
-          path: "/graphql/basics/operations/mutations"
-        }
-      ]
-    },
-    {
-      name: "Schema & Execution",
-      subpages: [
-        {
-          name: "Schema",
-          path: "/graphql/basics/schema-execution/schema"
-        },
-        {
-          name: "Resolvers",
-          path: "/graphql/basics/schema-execution/resolvers"
-        }
-      ]
-    },
-    {
-      name: "Real-Time",
-      subpages: [
-        {
-          name: "Subscriptions",
-          path: "/graphql/basics/real-time/subscriptions"
-        },
-        {
-          name: "Variables & Fragments",
-          path: "/graphql/basics/real-time/variables-fragments"
-        }
-      ]
-    }
-  ]
+    Fundamentals,
+    Operations,
+    SchemaExecution,
+    RealTime,
+  ],
 };
 
 export default Basics;

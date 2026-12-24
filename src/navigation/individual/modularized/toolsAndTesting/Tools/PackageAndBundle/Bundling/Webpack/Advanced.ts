@@ -1,48 +1,16 @@
 import type { Subpage } from '@/types/navigation';
 
+import Perf from '@/navigation/individual/modularized/toolsAndTesting/Tools/PackageAndBundle/Bundling/Webpack/Advanced/perf';
+import Dev from '@/navigation/individual/modularized/toolsAndTesting/Tools/PackageAndBundle/Bundling/Webpack/Advanced/dev';
+import Concepts from '@/navigation/individual/modularized/toolsAndTesting/Tools/PackageAndBundle/Bundling/Webpack/Advanced/concepts';
+
 const Advanced: Subpage = {
-  name: "Advanced",
+  name: 'Advanced',
   subpages: [
-    {
-      name: "Perf & Code Split",
-      subpages: [
-        {
-          name: "Caching & Minify",
-          path: "/tools/bundling/webpack/advanced/perf/caching-minify"
-        },
-        {
-          name: "Code Splitting",
-          path: "/tools/bundling/webpack/advanced/perf/code-splitting"
-        }
-      ]
-    },
-    {
-      name: "Dev & DX",
-      subpages: [
-        {
-          name: "Dev Server & HMR",
-          path: "/tools/bundling/webpack/advanced/dev/hmr"
-        },
-        {
-          name: "Source Maps",
-          path: "/tools/bundling/webpack/advanced/dev/source-maps"
-        }
-      ]
-    },
-    {
-      name: "Advanced Concepts",
-      subpages: [
-        {
-          name: "Tree Shaking",
-          path: "/tools/bundling/webpack/advanced/concepts/tree-shaking"
-        },
-        {
-          name: "Module Federation",
-          path: "/tools/bundling/webpack/advanced/concepts/module-federation"
-        }
-      ]
-    }
-  ]
+    Perf,
+    Dev,
+    Concepts,
+  ],
 };
 
 export default Advanced;

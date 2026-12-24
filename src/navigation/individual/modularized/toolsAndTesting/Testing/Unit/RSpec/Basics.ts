@@ -1,73 +1,18 @@
 import type { Subpage } from '@/types/navigation';
 
+import Fundamentals from '@/navigation/individual/modularized/toolsAndTesting/Testing/Unit/RSpec/Basics/fundamentals';
+import Authoring from '@/navigation/individual/modularized/toolsAndTesting/Testing/Unit/RSpec/Basics/authoring';
+import Matchers from '@/navigation/individual/modularized/toolsAndTesting/Testing/Unit/RSpec/Basics/matchers';
+import Doubles from '@/navigation/individual/modularized/toolsAndTesting/Testing/Unit/RSpec/Basics/doubles';
+
 const Basics: Subpage = {
-  name: "Basics",
+  name: 'Basics',
   subpages: [
-    {
-      name: "Fundamentals",
-      subpages: [
-        {
-          name: "Introduction",
-          path: "/testing/unit/rspec/basics/fundamentals/introduction"
-        },
-        {
-          name: "Install & Setup",
-          path: "/testing/unit/rspec/basics/fundamentals/install-setup"
-        },
-        {
-          name: "First Test",
-          path: "/testing/unit/rspec/basics/fundamentals/first-test"
-        },
-        {
-          name: "Running Tests",
-          path: "/testing/unit/rspec/basics/fundamentals/running-tests"
-        }
-      ]
-    },
-    {
-      name: "Authoring",
-      subpages: [
-        {
-          name: "describe & context",
-          path: "/testing/unit/rspec/basics/authoring/describe-context"
-        },
-        {
-          name: "let & subject",
-          path: "/testing/unit/rspec/basics/authoring/let-subject"
-        },
-        {
-          name: "before & after Hooks",
-          path: "/testing/unit/rspec/basics/authoring/before-after-hooks"
-        }
-      ]
-    },
-    {
-      name: "Matchers",
-      subpages: [
-        {
-          name: "Built-in Matchers",
-          path: "/testing/unit/rspec/basics/matchers/built-in"
-        },
-        {
-          name: "Custom Matchers",
-          path: "/testing/unit/rspec/basics/matchers/custom"
-        }
-      ]
-    },
-    {
-      name: "Doubles",
-      subpages: [
-        {
-          name: "Mocks & Stubs",
-          path: "/testing/unit/rspec/basics/doubles/mocks-stubs"
-        },
-        {
-          name: "Message Expectations",
-          path: "/testing/unit/rspec/basics/doubles/message-expectations"
-        }
-      ]
-    }
-  ]
+    Fundamentals,
+    Authoring,
+    Matchers,
+    Doubles,
+  ],
 };
 
 export default Basics;

@@ -1,34 +1,13 @@
 import type { Subpage } from '@/types/navigation';
 
+import Fundamentals from '@/navigation/individual/modularized/Languages/JavaScript/Advanced/Security/fundamentals';
+import Protection from '@/navigation/individual/modularized/Languages/JavaScript/Advanced/Security/protection';
+
 const Security: Subpage = {
   name: 'Security',
   subpages: [
-    {
-      name: 'Fundamentals',
-      subpages: [
-        {
-          name: 'Common Vulnerabilities',
-          path: '/javascript/security/fundamentals/vulnerabilities',
-        },
-        {
-          name: 'XSS and CSRF',
-          path: '/javascript/security/fundamentals/xsscsrf',
-        },
-      ],
-    },
-    {
-      name: 'Client-Side Protection',
-      subpages: [
-        {
-          name: 'Content Security Policy (CSP)',
-          path: '/javascript/security/protection/csp',
-        },
-        {
-          name: 'CORS and SameSite Cookies',
-          path: '/javascript/security/protection/corssamesite',
-        },
-      ],
-    },
+    Fundamentals,
+    Protection,
   ],
 };
 

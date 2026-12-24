@@ -1,48 +1,16 @@
 import type { Subpage } from '@/types/navigation';
 
+import Fundamentals from '@/navigation/individual/modularized/toolsAndTesting/Tools/PackageAndBundle/Bundling/Babel/Basics/fundamentals';
+import Setup from '@/navigation/individual/modularized/toolsAndTesting/Tools/PackageAndBundle/Bundling/Babel/Basics/setup';
+import Core from '@/navigation/individual/modularized/toolsAndTesting/Tools/PackageAndBundle/Bundling/Babel/Basics/core';
+
 const Basics: Subpage = {
-  name: "Basics",
+  name: 'Basics',
   subpages: [
-    {
-      name: "Fundamentals",
-      subpages: [
-        {
-          name: "What is Babel?",
-          path: "/tools/bundling/babel/basics/fundamentals/intro"
-        },
-        {
-          name: "Presets vs Plugins",
-          path: "/tools/bundling/babel/basics/fundamentals/presets-plugins"
-        }
-      ]
-    },
-    {
-      name: "Setup",
-      subpages: [
-        {
-          name: "Install & CLI",
-          path: "/tools/bundling/babel/basics/setup/install-cli"
-        },
-        {
-          name: "Config (.babelrc)",
-          path: "/tools/bundling/babel/basics/setup/config"
-        }
-      ]
-    },
-    {
-      name: "Core Usage",
-      subpages: [
-        {
-          name: "Transpile JS/TS",
-          path: "/tools/bundling/babel/basics/core/transpile"
-        },
-        {
-          name: "Polyfills (core-js)",
-          path: "/tools/bundling/babel/basics/core/polyfills"
-        }
-      ]
-    }
-  ]
+    Fundamentals,
+    Setup,
+    Core,
+  ],
 };
 
 export default Basics;

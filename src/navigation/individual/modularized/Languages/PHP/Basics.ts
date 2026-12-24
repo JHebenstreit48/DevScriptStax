@@ -1,61 +1,18 @@
 import type { Subpage } from '@/types/navigation';
 
+import Fundamentals from '@/navigation/individual/modularized/Languages/PHP/Basics/fundamentals';
+import ControlFlow from '@/navigation/individual/modularized/Languages/PHP/Basics/controlFlow';
+import Data from '@/navigation/individual/modularized/Languages/PHP/Basics/data';
+import Functions from '@/navigation/individual/modularized/Languages/PHP/Basics/functions';
+
 const Basics: Subpage = {
-  name: "Basics",
+  name: 'Basics',
   subpages: [
-    {
-      name: "Fundamentals",
-      subpages: [
-        {
-          name: "Intro",
-          path: "/languages/php/basics/fundamentals/intro"
-        },
-        {
-          name: "Setup & Syntax",
-          path: "/languages/php/basics/fundamentals/setup-syntax"
-        }
-      ]
-    },
-    {
-      name: "Control Flow",
-      subpages: [
-        {
-          name: "Conditionals",
-          path: "/languages/php/basics/control-flow/conditionals"
-        },
-        {
-          name: "Loops",
-          path: "/languages/php/basics/control-flow/loops"
-        }
-      ]
-    },
-    {
-      name: "Data",
-      subpages: [
-        {
-          name: "Variables & Types",
-          path: "/languages/php/basics/data/variables-types"
-        },
-        {
-          name: "Arrays",
-          path: "/languages/php/basics/data/arrays"
-        }
-      ]
-    },
-    {
-      name: "Functions",
-      subpages: [
-        {
-          name: "Basics",
-          path: "/languages/php/basics/functions/basics"
-        },
-        {
-          name: "Parameters & Returns",
-          path: "/languages/php/basics/functions/parameters-returns"
-        }
-      ]
-    }
-  ]
+    Fundamentals,
+    ControlFlow,
+    Data,
+    Functions,
+  ],
 };
 
 export default Basics;

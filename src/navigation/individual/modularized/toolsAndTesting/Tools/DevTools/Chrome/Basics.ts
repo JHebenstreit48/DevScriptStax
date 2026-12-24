@@ -1,48 +1,16 @@
 import type { Subpage } from '@/types/navigation';
 
+import Fundamentals from '@/navigation/individual/modularized/toolsAndTesting/Tools/DevTools/Chrome/Basics/fundamentals';
+import Panels from '@/navigation/individual/modularized/toolsAndTesting/Tools/DevTools/Chrome/Basics/panels';
+import Network from '@/navigation/individual/modularized/toolsAndTesting/Tools/DevTools/Chrome/Basics/network';
+
 const Basics: Subpage = {
-  name: "Basics",
+  name: 'Basics',
   subpages: [
-    {
-      name: "Fundamentals",
-      subpages: [
-        {
-          name: "Introduction",
-          path: "/chrome-devtools/basics/fundamentals/introduction"
-        },
-        {
-          name: "Setup & Shortcuts",
-          path: "/chrome-devtools/basics/fundamentals/setup-and-shortcuts"
-        }
-      ]
-    },
-    {
-      name: "Panels",
-      subpages: [
-        {
-          name: "Elements & Styles",
-          path: "/chrome-devtools/basics/panels/elements-and-styles"
-        },
-        {
-          name: "Console & Sources",
-          path: "/chrome-devtools/basics/panels/console-and-sources"
-        }
-      ]
-    },
-    {
-      name: "Network",
-      subpages: [
-        {
-          name: "Requests & Throttling",
-          path: "/chrome-devtools/basics/network/requests-and-throttling"
-        },
-        {
-          name: "Caching & Storage",
-          path: "/chrome-devtools/basics/network/caching-and-storage"
-        }
-      ]
-    }
-  ]
+    Fundamentals,
+    Panels,
+    Network,
+  ],
 };
 
 export default Basics;

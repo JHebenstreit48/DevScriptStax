@@ -1,61 +1,18 @@
 import type { Subpage } from '@/types/navigation';
 
+import SchemaDesign from '@/navigation/individual/modularized/BackEnd/GraphQLAndApollo/GraphQL/Advanced/schemaDesign';
+import Directives from '@/navigation/individual/modularized/BackEnd/GraphQLAndApollo/GraphQL/Advanced/directives';
+import Performance from '@/navigation/individual/modularized/BackEnd/GraphQLAndApollo/GraphQL/Advanced/performance';
+import Composition from '@/navigation/individual/modularized/BackEnd/GraphQLAndApollo/GraphQL/Advanced/composition';
+
 const Advanced: Subpage = {
-  name: "Advanced",
+  name: 'Advanced',
   subpages: [
-    {
-      name: "Schema Design",
-      subpages: [
-        {
-          name: "Custom Scalars",
-          path: "/graphql/advanced/schema-design/custom-scalars"
-        },
-        {
-          name: "Interfaces & Unions",
-          path: "/graphql/advanced/schema-design/interfaces-unions"
-        }
-      ]
-    },
-    {
-      name: "Directives",
-      subpages: [
-        {
-          name: "Built-in Directives",
-          path: "/graphql/advanced/directives/built-in"
-        },
-        {
-          name: "Custom Directives",
-          path: "/graphql/advanced/directives/custom"
-        }
-      ]
-    },
-    {
-      name: "Performance",
-      subpages: [
-        {
-          name: "N+1 and DataLoader Pattern",
-          path: "/graphql/advanced/performance/n-plus-one-dataloader"
-        },
-        {
-          name: "Caching Concepts",
-          path: "/graphql/advanced/performance/caching-concepts"
-        }
-      ]
-    },
-    {
-      name: "Composition",
-      subpages: [
-        {
-          name: "Federation Concepts",
-          path: "/graphql/advanced/composition/federation-concepts"
-        },
-        {
-          name: "Schema Stitching Concepts",
-          path: "/graphql/advanced/composition/schema-stitching"
-        }
-      ]
-    }
-  ]
+    SchemaDesign,
+    Directives,
+    Performance,
+    Composition,
+  ],
 };
 
 export default Advanced;

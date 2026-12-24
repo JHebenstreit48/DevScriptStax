@@ -1,35 +1,14 @@
 import type { Subpage } from '@/types/navigation';
 
+import Performance from '@/navigation/individual/modularized/toolsAndTesting/Tools/PackageAndBundle/Bundling/Babel/Advanced/performance';
+import Integration from '@/navigation/individual/modularized/toolsAndTesting/Tools/PackageAndBundle/Bundling/Babel/Advanced/integration';
+
 const Advanced: Subpage = {
-  name: "Advanced",
+  name: 'Advanced',
   subpages: [
-    {
-      name: "Performance",
-      subpages: [
-        {
-          name: "Cache & Targets",
-          path: "/tools/bundling/babel/advanced/perf/cache-targets"
-        },
-        {
-          name: "Plugin Tuning",
-          path: "/tools/bundling/babel/advanced/perf/plugin-tuning"
-        }
-      ]
-    },
-    {
-      name: "Integration",
-      subpages: [
-        {
-          name: "With Webpack",
-          path: "/tools/bundling/babel/advanced/integration/webpack"
-        },
-        {
-          name: "With Jest",
-          path: "/tools/bundling/babel/advanced/integration/jest"
-        }
-      ]
-    }
-  ]
+    Performance,
+    Integration,
+  ],
 };
 
 export default Advanced;

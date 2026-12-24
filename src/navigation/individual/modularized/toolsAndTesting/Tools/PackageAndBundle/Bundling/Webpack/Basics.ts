@@ -1,61 +1,18 @@
 import type { Subpage } from '@/types/navigation';
 
+import Fundamentals from '@/navigation/individual/modularized/toolsAndTesting/Tools/PackageAndBundle/Bundling/Webpack/Basics/fundamentals';
+import Setup from '@/navigation/individual/modularized/toolsAndTesting/Tools/PackageAndBundle/Bundling/Webpack/Basics/setup';
+import Core from '@/navigation/individual/modularized/toolsAndTesting/Tools/PackageAndBundle/Bundling/Webpack/Basics/core';
+import Plugins from '@/navigation/individual/modularized/toolsAndTesting/Tools/PackageAndBundle/Bundling/Webpack/Basics/plugins';
+
 const Basics: Subpage = {
-  name: "Basics",
+  name: 'Basics',
   subpages: [
-    {
-      name: "Fundamentals",
-      subpages: [
-        {
-          name: "What is Webpack?",
-          path: "/tools/bundling/webpack/basics/fundamentals/intro"
-        },
-        {
-          name: "Key Concepts",
-          path: "/tools/bundling/webpack/basics/fundamentals/concepts"
-        }
-      ]
-    },
-    {
-      name: "Setup",
-      subpages: [
-        {
-          name: "Install & Init",
-          path: "/tools/bundling/webpack/basics/setup/install-init"
-        },
-        {
-          name: "webpack.config.js",
-          path: "/tools/bundling/webpack/basics/setup/config"
-        }
-      ]
-    },
-    {
-      name: "Core Build",
-      subpages: [
-        {
-          name: "Entry & Output",
-          path: "/tools/bundling/webpack/basics/core/entry-output"
-        },
-        {
-          name: "Loaders",
-          path: "/tools/bundling/webpack/basics/core/loaders"
-        }
-      ]
-    },
-    {
-      name: "Plugins",
-      subpages: [
-        {
-          name: "Common Plugins",
-          path: "/tools/bundling/webpack/basics/plugins/common"
-        },
-        {
-          name: "HTML & Assets",
-          path: "/tools/bundling/webpack/basics/plugins/html-assets"
-        }
-      ]
-    }
-  ]
+    Fundamentals,
+    Setup,
+    Core,
+    Plugins,
+  ],
 };
 
 export default Basics;

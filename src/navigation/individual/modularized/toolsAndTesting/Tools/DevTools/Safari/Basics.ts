@@ -1,61 +1,18 @@
 import type { Subpage } from '@/types/navigation';
 
+import Fundamentals from '@/navigation/individual/modularized/toolsAndTesting/Tools/DevTools/Safari/Basics/fundamentals';
+import Panels from '@/navigation/individual/modularized/toolsAndTesting/Tools/DevTools/Safari/Basics/panels';
+import Network from '@/navigation/individual/modularized/toolsAndTesting/Tools/DevTools/Safari/Basics/network';
+import RemoteIOS from '@/navigation/individual/modularized/toolsAndTesting/Tools/DevTools/Safari/Basics/remoteIOS';
+
 const Basics: Subpage = {
-  name: "Basics",
+  name: 'Basics',
   subpages: [
-    {
-      name: "Fundamentals",
-      subpages: [
-        {
-          name: "Introduction",
-          path: "/safari-web-inspector/basics/fundamentals/introduction"
-        },
-        {
-          name: "Enable & Setup",
-          path: "/safari-web-inspector/basics/fundamentals/enable-and-setup"
-        }
-      ]
-    },
-    {
-      name: "Panels",
-      subpages: [
-        {
-          name: "Elements & Styles",
-          path: "/safari-web-inspector/basics/panels/elements-and-styles"
-        },
-        {
-          name: "Console & Sources",
-          path: "/safari-web-inspector/basics/panels/console-and-sources"
-        }
-      ]
-    },
-    {
-      name: "Network",
-      subpages: [
-        {
-          name: "Requests & Throttling",
-          path: "/safari-web-inspector/basics/network/requests-and-throttling"
-        },
-        {
-          name: "Caching & Storage",
-          path: "/safari-web-inspector/basics/network/caching-and-storage"
-        }
-      ]
-    },
-    {
-      name: "Remote iOS",
-      subpages: [
-        {
-          name: "Connect to iOS",
-          path: "/safari-web-inspector/basics/remote-ios/connect-to-ios"
-        },
-        {
-          name: "WKWebView Tips",
-          path: "/safari-web-inspector/basics/remote-ios/wkwebview-tips"
-        }
-      ]
-    }
-  ]
+    Fundamentals,
+    Panels,
+    Network,
+    RemoteIOS,
+  ],
 };
 
 export default Basics;

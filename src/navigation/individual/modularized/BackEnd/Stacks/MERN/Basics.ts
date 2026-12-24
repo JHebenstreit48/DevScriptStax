@@ -1,74 +1,20 @@
 import type { Subpage } from '@/types/navigation';
 
+import Fundamentals from '@/navigation/individual/modularized/BackEnd/Stacks/MERN/Basics/fundamentals';
+import ProjectSetup from '@/navigation/individual/modularized/BackEnd/Stacks/MERN/Basics/projectSetup';
+import APIAndDataFlow from '@/navigation/individual/modularized/BackEnd/Stacks/MERN/Basics/apiAndDataFlow';
+import AuthBasics from '@/navigation/individual/modularized/BackEnd/Stacks/MERN/Basics/authBasics';
+import Deployment from '@/navigation/individual/modularized/BackEnd/Stacks/MERN/Basics/deployment';
+
 const Basics: Subpage = {
-  name: "Basics",
+  name: 'Basics',
   subpages: [
-    {
-      name: "Fundamentals",
-      subpages: [
-        {
-          name: "Introduction",
-          path: "/mern/basics/fundamentals/introduction"
-        },
-        {
-          name: "Architecture & Folders",
-          path: "/mern/basics/fundamentals/architecture-and-folders"
-        }
-      ]
-    },
-    {
-      name: "Project Setup",
-      subpages: [
-        {
-          name: "Init FE & BE",
-          path: "/mern/basics/project-setup/init-fe-and-be"
-        },
-        {
-          name: "Env & CORS Basics",
-          path: "/mern/basics/project-setup/env-and-cors-basics"
-        }
-      ]
-    },
-    {
-      name: "API & Data Flow",
-      subpages: [
-        {
-          name: "REST Conventions & DTOs",
-          path: "/mern/basics/api-and-data-flow/rest-conventions-and-dtos"
-        },
-        {
-          name: "Client Integration",
-          path: "/mern/basics/api-and-data-flow/client-integration"
-        }
-      ]
-    },
-    {
-      name: "Auth (Basics)",
-      subpages: [
-        {
-          name: "JWT Flow Overview",
-          path: "/mern/basics/auth-basics/jwt-flow-overview"
-        },
-        {
-          name: "Protected Routes & Guards",
-          path: "/mern/basics/auth-basics/protected-routes-and-guards"
-        }
-      ]
-    },
-    {
-      name: "Deployment",
-      subpages: [
-        {
-          name: "Single vs Split Origin",
-          path: "/mern/basics/deployment/single-vs-split-origin"
-        },
-        {
-          name: "Prod Env & Secrets",
-          path: "/mern/basics/deployment/prod-env-and-secrets"
-        }
-      ]
-    }
-  ]
+    Fundamentals,
+    ProjectSetup,
+    APIAndDataFlow,
+    AuthBasics,
+    Deployment,
+  ],
 };
 
 export default Basics;

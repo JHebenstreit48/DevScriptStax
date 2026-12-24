@@ -1,61 +1,18 @@
 import type { Subpage } from '@/types/navigation';
 
+import Workspaces from '@/navigation/individual/modularized/toolsAndTesting/Tools/PackageAndBundle/PackageManagement/Pnpm/Advanced/workspaces';
+import NodeModules from '@/navigation/individual/modularized/toolsAndTesting/Tools/PackageAndBundle/PackageManagement/Pnpm/Advanced/nodeModules';
+import Perf from '@/navigation/individual/modularized/toolsAndTesting/Tools/PackageAndBundle/PackageManagement/Pnpm/Advanced/perf';
+import CISecurity from '@/navigation/individual/modularized/toolsAndTesting/Tools/PackageAndBundle/PackageManagement/Pnpm/Advanced/ciSecurity';
+
 const Advanced: Subpage = {
-  name: "Advanced",
+  name: 'Advanced',
   subpages: [
-    {
-      name: "Workspaces",
-      subpages: [
-        {
-          name: "Workspace Config",
-          path: "/tools/package-management/pnpm/advanced/workspaces/config"
-        },
-        {
-          name: "Filtering & Recursive",
-          path: "/tools/package-management/pnpm/advanced/workspaces/filtering-recursive"
-        }
-      ]
-    },
-    {
-      name: "Node Modules Layout",
-      subpages: [
-        {
-          name: "Symlinked Structure",
-          path: "/tools/package-management/pnpm/advanced/node-modules/symlinked-structure"
-        },
-        {
-          name: "Hoisting Options",
-          path: "/tools/package-management/pnpm/advanced/node-modules/hoisting"
-        }
-      ]
-    },
-    {
-      name: "Perf & Dedup",
-      subpages: [
-        {
-          name: "Global Store Perf",
-          path: "/tools/package-management/pnpm/advanced/perf/global-store"
-        },
-        {
-          name: "Deduplicate & Overrides",
-          path: "/tools/package-management/pnpm/advanced/perf/dedupe-overrides"
-        }
-      ]
-    },
-    {
-      name: "CI & Security",
-      subpages: [
-        {
-          name: "CI Integration",
-          path: "/tools/package-management/pnpm/advanced/ci-security/ci"
-        },
-        {
-          name: "Lockfile & Audit",
-          path: "/tools/package-management/pnpm/advanced/ci-security/lockfile-audit"
-        }
-      ]
-    }
-  ]
+    Workspaces,
+    NodeModules,
+    Perf,
+    CISecurity,
+  ],
 };
 
 export default Advanced;

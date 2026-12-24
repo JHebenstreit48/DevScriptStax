@@ -1,48 +1,16 @@
 import type { Subpage } from '@/types/navigation';
 
+import Kubernetes from '@/navigation/individual/modularized/CloudAndDeployment/CloudProviders/VPS/Linode/Advanced/kubernetes';
+import Automation from '@/navigation/individual/modularized/CloudAndDeployment/CloudProviders/VPS/Linode/Advanced/automation';
+import Deployment from '@/navigation/individual/modularized/CloudAndDeployment/CloudProviders/VPS/Linode/Advanced/deployment';
+
 const Advanced: Subpage = {
-  name: "Advanced",
+  name: 'Advanced',
   subpages: [
-    {
-      name: "Kubernetes & Containers",
-      subpages: [
-        {
-          name: "LKE (Kubernetes Engine)",
-          path: "/cloud-providers/vps/linode/advanced/kubernetes/lke"
-        },
-        {
-          name: "Docker on Linode",
-          path: "/cloud-providers/vps/linode/advanced/kubernetes/docker-on-linode"
-        }
-      ]
-    },
-    {
-      name: "Automation & IaC",
-      subpages: [
-        {
-          name: "Linode CLI",
-          path: "/cloud-providers/vps/linode/advanced/automation/linode-cli"
-        },
-        {
-          name: "Terraform on Linode",
-          path: "/cloud-providers/vps/linode/advanced/automation/terraform"
-        }
-      ]
-    },
-    {
-      name: "Deployment",
-      subpages: [
-        {
-          name: "StackScripts",
-          path: "/cloud-providers/vps/linode/advanced/deployment/stackscripts"
-        },
-        {
-          name: "Marketplace Apps",
-          path: "/cloud-providers/vps/linode/advanced/deployment/marketplace-apps"
-        }
-      ]
-    }
-  ]
+    Kubernetes,
+    Automation,
+    Deployment,
+  ],
 };
 
 export default Advanced;

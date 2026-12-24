@@ -1,87 +1,22 @@
 import type { Subpage } from '@/types/navigation';
 
+import InsoCI from '@/navigation/individual/modularized/toolsAndTesting/Tools/API/Insomnia/Advanced/insoCI';
+import Portability from '@/navigation/individual/modularized/toolsAndTesting/Tools/API/Insomnia/Advanced/portability';
+import Extensibility from '@/navigation/individual/modularized/toolsAndTesting/Tools/API/Insomnia/Advanced/extensibility';
+import Protocols from '@/navigation/individual/modularized/toolsAndTesting/Tools/API/Insomnia/Advanced/protocols';
+import Security from '@/navigation/individual/modularized/toolsAndTesting/Tools/API/Insomnia/Advanced/security';
+import Mocking from '@/navigation/individual/modularized/toolsAndTesting/Tools/API/Insomnia/Advanced/mocking';
+
 const Advanced: Subpage = {
-  name: "Advanced",
+  name: 'Advanced',
   subpages: [
-    {
-      name: "Inso & CI",
-      subpages: [
-        {
-          name: "Inso CLI",
-          path: "/tools/api/insomnia/advanced/inso-ci/inso-cli"
-        },
-        {
-          name: "CI Pipelines",
-          path: "/tools/api/insomnia/advanced/inso-ci/pipelines"
-        }
-      ]
-    },
-    {
-      name: "Portability",
-      subpages: [
-        {
-          name: "Export & Import",
-          path: "/tools/api/insomnia/advanced/portability/export-import"
-        },
-        {
-          name: "Backup & Sync",
-          path: "/tools/api/insomnia/advanced/portability/backup-sync"
-        }
-      ]
-    },
-    {
-      name: "Extensibility",
-      subpages: [
-        {
-          name: "Plugins",
-          path: "/tools/api/insomnia/advanced/extensibility/plugins"
-        },
-        {
-          name: "Template Tags",
-          path: "/tools/api/insomnia/advanced/extensibility/template-tags"
-        }
-      ]
-    },
-    {
-      name: "Protocols",
-      subpages: [
-        {
-          name: "GraphQL in Insomnia",
-          path: "/tools/api/insomnia/advanced/protocols/graphql-in-insomnia"
-        },
-        {
-          name: "gRPC & WS",
-          path: "/tools/api/insomnia/advanced/protocols/grpc-ws"
-        }
-      ]
-    },
-    {
-      name: "Security",
-      subpages: [
-        {
-          name: "Client Certs",
-          path: "/tools/api/insomnia/advanced/security/client-certs"
-        },
-        {
-          name: "Cookie Jar & CSRF",
-          path: "/tools/api/insomnia/advanced/security/cookie-jar-csrf"
-        }
-      ]
-    },
-    {
-      name: "Mocking",
-      subpages: [
-        {
-          name: "Mock Server",
-          path: "/tools/api/insomnia/advanced/mocking/mock-server"
-        },
-        {
-          name: "Route Variants",
-          path: "/tools/api/insomnia/advanced/mocking/route-variants"
-        }
-      ]
-    }
-  ]
+    InsoCI,
+    Portability,
+    Extensibility,
+    Protocols,
+    Security,
+    Mocking,
+  ],
 };
 
 export default Advanced;

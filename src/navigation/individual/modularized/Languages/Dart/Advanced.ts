@@ -1,87 +1,22 @@
 import type { Subpage } from '@/types/navigation';
 
+import Generics from '@/navigation/individual/modularized/Languages/Dart/Advanced/generics';
+import Async from '@/navigation/individual/modularized/Languages/Dart/Advanced/async';
+import Isolates from '@/navigation/individual/modularized/Languages/Dart/Advanced/isolates';
+import Interop from '@/navigation/individual/modularized/Languages/Dart/Advanced/interop';
+import MetaAnno from '@/navigation/individual/modularized/Languages/Dart/Advanced/metaAnno';
+import Performance from '@/navigation/individual/modularized/Languages/Dart/Advanced/performance';
+
 const Advanced: Subpage = {
-  name: "Advanced",
+  name: 'Advanced',
   subpages: [
-    {
-      name: "Generics",
-      subpages: [
-        {
-          name: "Type Params",
-          path: "/dart/advanced/generics/type-params"
-        },
-        {
-          name: "Typedefs",
-          path: "/dart/advanced/generics/typedefs"
-        }
-      ]
-    },
-    {
-      name: "Async & Streams",
-      subpages: [
-        {
-          name: "Futures & await",
-          path: "/dart/advanced/async/futures-await"
-        },
-        {
-          name: "Streams",
-          path: "/dart/advanced/async/streams"
-        }
-      ]
-    },
-    {
-      name: "Isolates",
-      subpages: [
-        {
-          name: "Basics",
-          path: "/dart/advanced/isolates/basics"
-        },
-        {
-          name: "Message Passing",
-          path: "/dart/advanced/isolates/message-passing"
-        }
-      ]
-    },
-    {
-      name: "Interop",
-      subpages: [
-        {
-          name: "FFI",
-          path: "/dart/advanced/interop/ffi"
-        },
-        {
-          name: "JS Interop",
-          path: "/dart/advanced/interop/js"
-        }
-      ]
-    },
-    {
-      name: "Meta & Anno",
-      subpages: [
-        {
-          name: "Annotations",
-          path: "/dart/advanced/meta-anno/annotations"
-        },
-        {
-          name: "Source Gen",
-          path: "/dart/advanced/meta-anno/source-gen"
-        }
-      ]
-    },
-    {
-      name: "Performance",
-      subpages: [
-        {
-          name: "DevTools",
-          path: "/dart/advanced/perf/devtools"
-        },
-        {
-          name: "Memory & GC",
-          path: "/dart/advanced/perf/memory-gc"
-        }
-      ]
-    }
-  ]
+    Generics,
+    Async,
+    Isolates,
+    Interop,
+    MetaAnno,
+    Performance,
+  ],
 };
 
 export default Advanced;

@@ -1,52 +1,16 @@
 import type { Subpage } from '@/types/navigation';
 
+import Fundamentals from '@/navigation/individual/modularized/CloudAndDeployment/CloudProviders/VPS/HetznerCloud/Basics/fundamentals';
+import CoreServices from '@/navigation/individual/modularized/CloudAndDeployment/CloudProviders/VPS/HetznerCloud/Basics/coreServices';
+import Networking from '@/navigation/individual/modularized/CloudAndDeployment/CloudProviders/VPS/HetznerCloud/Basics/networking';
+
 const Basics: Subpage = {
-  name: "Basics",
+  name: 'Basics',
   subpages: [
-    {
-      name: "Fundamentals",
-      subpages: [
-        {
-          name: "Account Setup",
-          path: "/cloud-providers/vps/hetzner-cloud/basics/fundamentals/account-setup"
-        },
-        {
-          name: "Cloud Console Overview",
-          path: "/cloud-providers/vps/hetzner-cloud/basics/fundamentals/cloud-console-overview"
-        }
-      ]
-    },
-    {
-      name: "Core Services",
-      subpages: [
-        {
-          name: "Servers (Compute)",
-          path: "/cloud-providers/vps/hetzner-cloud/basics/core-services/servers"
-        },
-        {
-          name: "Volumes (Block Storage)",
-          path: "/cloud-providers/vps/hetzner-cloud/basics/core-services/volumes"
-        },
-        {
-          name: "Object Storage",
-          path: "/cloud-providers/vps/hetzner-cloud/basics/core-services/object-storage"
-        }
-      ]
-    },
-    {
-      name: "Networking Basics",
-      subpages: [
-        {
-          name: "Private Networks & Firewalls",
-          path: "/cloud-providers/vps/hetzner-cloud/basics/networking/private-networks-and-firewalls"
-        },
-        {
-          name: "Load Balancers",
-          path: "/cloud-providers/vps/hetzner-cloud/basics/networking/load-balancers"
-        }
-      ]
-    }
-  ]
+    Fundamentals,
+    CoreServices,
+    Networking,
+  ],
 };
 
 export default Basics;

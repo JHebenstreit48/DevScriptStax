@@ -1,47 +1,15 @@
 import type { Subpage } from '@/types/navigation';
 
+import Fundamentals from '@/navigation/individual/modularized/FrontEnd/React/Basics/CoreConcepts/fundamentals';
+import PropsAndState from '@/navigation/individual/modularized/FrontEnd/React/Basics/CoreConcepts/propsAndState';
+import Forms from '@/navigation/individual/modularized/FrontEnd/React/Basics/CoreConcepts/forms';
+
 const CoreConcepts: Subpage = {
   name: 'Core Concepts',
   subpages: [
-    {
-      name: 'Fundamentals',
-      subpages: [
-        {
-          name: 'JSX',
-          path: '/react/basics/core/fundamentals/jsx',
-        },
-        {
-          name: 'Event Handling',
-          path: '/react/basics/core/fundamentals/event-handling',
-        },
-      ],
-    },
-    {
-      name: 'Props & State',
-      subpages: [
-        {
-          name: 'Props',
-          path: '/react/basics/core/props-and-state/props',
-        },
-        {
-          name: 'State',
-          path: '/react/basics/core/props-and-state/state',
-        },
-      ],
-    },
-    {
-      name: 'Forms',
-      subpages: [
-        {
-          name: 'Controlled vs Uncontrolled',
-          path: '/react/basics/core/forms/controlled',
-        },
-        {
-          name: 'Patterns & Libraries',
-          path: '/react/basics/core/forms/libraries',
-        },
-      ],
-    },
+    Fundamentals,
+    PropsAndState,
+    Forms,
   ],
 };
 
