@@ -1,8 +1,8 @@
 import type { Subpage } from '@/types/navigation';
 
 export type NavLeaf = {
-  urlPath: string;
-  crumbs: string[];
+  urlPath: string;      // "/angular/basics/..."
+  crumbs: string[];     // ["Front End","Angular","Basics","Fundamentals","Introduction"]
 };
 
 export function flattenNav(pages: Subpage[]): NavLeaf[] {
