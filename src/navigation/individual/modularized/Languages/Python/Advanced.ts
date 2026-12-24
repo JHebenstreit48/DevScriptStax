@@ -8,11 +8,11 @@ const Advanced: Subpage = {
       subpages: [
         {
           name: "Dunder Methods",
-          path: "/python/advanced/datamodel/dunder-methods"
+          path: "/languages/python/advanced/data-model/dunder-methods"
         },
         {
           name: "Iterators & Generators",
-          path: "/python/advanced/datamodel/iterators-generators"
+          path: "/languages/python/advanced/data-model/iterators-and-generators"
         }
       ]
     },
@@ -21,11 +21,11 @@ const Advanced: Subpage = {
       subpages: [
         {
           name: "Generics & Protocols",
-          path: "/python/advanced/typing/generics-protocols"
+          path: "/languages/python/advanced/typing/generics-and-protocols"
         },
         {
           name: "Type Narrowing & TypedDict",
-          path: "/python/advanced/typing/narrowing-typeddict"
+          path: "/languages/python/advanced/typing/narrowing-and-typeddict"
         }
       ]
     },
@@ -34,15 +34,28 @@ const Advanced: Subpage = {
       subpages: [
         {
           name: "Multithreading",
-          path: "/python/advanced/concurrency/multithreading"
+          path: "/languages/python/advanced/concurrency/multithreading"
         },
         {
           name: "Multiprocessing",
-          path: "/python/advanced/concurrency/multiprocessing"
+          path: "/languages/python/advanced/concurrency/multiprocessing"
         },
         {
-          name: "Asyncio Patterns",
-          path: "/python/advanced/concurrency/asyncio-patterns"
+          name: "Async/Await & Asyncio",
+          path: "/languages/python/advanced/concurrency/async-await-and-asyncio"
+        }
+      ]
+    },
+    {
+      name: "Web & APIs",
+      subpages: [
+        {
+          name: "API Requests",
+          path: "/languages/python/advanced/web-and-apis/api-requests"
+        },
+        {
+          name: "Web Scraping",
+          path: "/languages/python/advanced/web-and-apis/web-scraping"
         }
       ]
     },
@@ -51,15 +64,15 @@ const Advanced: Subpage = {
       subpages: [
         {
           name: "Optimization",
-          path: "/python/advanced/performance/optimization"
+          path: "/languages/python/advanced/performance/optimization"
         },
         {
           name: "Profiling",
-          path: "/python/advanced/performance/profiling"
+          path: "/languages/python/advanced/performance/profiling"
         },
         {
           name: "Memory Management",
-          path: "/python/advanced/performance/memory"
+          path: "/languages/python/advanced/performance/memory"
         }
       ]
     },
@@ -68,11 +81,11 @@ const Advanced: Subpage = {
       subpages: [
         {
           name: "Decorators & Descriptors",
-          path: "/python/advanced/metaprogramming/decorators-descriptors"
+          path: "/languages/python/advanced/metaprogramming/decorators-and-descriptors"
         },
         {
           name: "Metaclasses",
-          path: "/python/advanced/metaprogramming/metaclasses"
+          path: "/languages/python/advanced/metaprogramming/metaclasses"
         }
       ]
     },
@@ -81,11 +94,11 @@ const Advanced: Subpage = {
       subpages: [
         {
           name: "Distributions",
-          path: "/python/advanced/packaging/distributions"
+          path: "/languages/python/advanced/packaging/distributions"
         },
         {
           name: "Publishing",
-          path: "/python/advanced/packaging/publishing"
+          path: "/languages/python/advanced/packaging/publishing"
         }
       ]
     }
