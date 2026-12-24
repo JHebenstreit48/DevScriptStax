@@ -9,7 +9,7 @@ const navigation = path.join(process.cwd(), 'src/navigation');
 
 // The menu is built in three levels, and each one imports from the next
 const combined = path.join(navigation, 'combined/topics'); // main tabs
-const topics = path.join(navigation, 'individual/Topics'); // topics
+const topics = path.join(navigation, config.folders.navTopics); // topics
 const modularized = path.join(navigation, 'individual/modularized'); // everything inside
 
 const slashes = (p: string) => p.replace(/\\/g, '/');
