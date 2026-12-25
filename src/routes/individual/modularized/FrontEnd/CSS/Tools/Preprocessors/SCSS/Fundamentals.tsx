@@ -2,7 +2,7 @@ import { lazy } from 'react';
 import { RouteObject } from 'react-router-dom';
 
 const IntroAndDifferences = lazy(() => import('@/pages/mainTabs/FrontEnd/CSS/Tools/Preprocessors/SCSS/Fundamentals/IntroAndDifferences'));
-const SyntaxVsSass = lazy(() => import('@/pages/mainTabs/FrontEnd/CSS/Tools/Preprocessors/SCSS/Fundamentals/SyntaxVsSass'));
+const SyntaxVsSass = lazy(() => import('@/pages/mainTabs/FrontEnd/CSS/Tools/Preprocessors/Sass/basics/syntax/SyntaxVsSass'));
 const WhySCSS = lazy(() => import('@/pages/mainTabs/FrontEnd/CSS/Tools/Preprocessors/SCSS/Fundamentals/WhySCSS'));
 
 const Fundamentals: RouteObject[] = [
@@ -11,7 +11,7 @@ const Fundamentals: RouteObject[] = [
     element: <IntroAndDifferences />,
   },
   {
-    path: '/css/tools/preprocessors/scss/fundamentals/syntax-vs-sass',
+    path: '/css/tools/preprocessors/sass/syntax/scss-vs-sass',
     element: <SyntaxVsSass />,
   },
   {

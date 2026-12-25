@@ -5,6 +5,8 @@ import GUIAndCLI from '@/routes/individual/modularized/BackEnd/Databases/MongoDB
 
 
 import DevWorkflow from '@/routes/individual/modularized/BackEnd/Databases/MongoDB/Tools/DevWorkflow';
+import DataMoveBackup from '@/routes/individual/modularized/BackEnd/Databases/MongoDB/Tools/dataMoveBackup';
+import Monitoring from '@/routes/individual/modularized/BackEnd/Databases/MongoDB/Tools/monitoring';
 
 const Tools: RouteObject[] = [
 
@@ -12,7 +14,9 @@ const Tools: RouteObject[] = [
     ...GUIAndCLI,
 
     
-    ...DevWorkflow
+    ...DevWorkflow,
+    ...DataMoveBackup,
+    ...Monitoring,
 ];
 
 export default Tools;

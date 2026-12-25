@@ -6,18 +6,19 @@ const SelectorStrategies = lazy(() => import('@/pages/mainTabs/toolsAndTesting/T
 const Assertions = lazy(() => import('@/pages/mainTabs/toolsAndTesting/Testing/End2End/Cypress/Basics/Syntax/Assertions'));
 const CommandsAndChaining = lazy(() => import('@/pages/mainTabs/toolsAndTesting/Testing/End2End/Cypress/Basics/Syntax/CommandsAndChaining'));
 const HooksAndLifecycle = lazy(() => import('@/pages/mainTabs/toolsAndTesting/Testing/End2End/Cypress/Basics/Syntax/HooksAndLifecycle'));
+const CommandsQuerying = lazy(() => import('@/pages/mainTabs/toolsAndTesting/Testing/End2End/Cypress/Basics/Syntax/commandsQuerying'));
 
 const Syntax: RouteObject[] = [
   {
-    path: '/testing/e2e/cypress/syntax/test-blocks',
+    path: '/e2e/cypress/basics/syntax/test-blocks',
     element: <TestBlockStructure />,
   },
   {
-    path: '/testing/e2e/cypress/syntax/selector-strategies',
+    path: '/e2e/cypress/basics/syntax/selector-strategies',
     element: <SelectorStrategies />,
   },
   {
-    path: '/testing/e2e/cypress/syntax/assertions',
+    path: '/e2e/cypress/basics/syntax/assertions',
     element: <Assertions />,
   },
   {
@@ -25,8 +26,12 @@ const Syntax: RouteObject[] = [
     element: <CommandsAndChaining />,
   },
   {
-    path: '/testing/e2e/cypress/syntax/hooks-lifecycle',
+    path: '/e2e/cypress/basics/syntax/hooks-lifecycle',
     element: <HooksAndLifecycle />,
+  },
+  {
+    path: '/e2e/cypress/basics/syntax/commands-querying',
+    element: <CommandsQuerying />,
   },
 ];
 

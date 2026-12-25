@@ -6,11 +6,11 @@ const Publishing = lazy(() => import('@/pages/mainTabs/Languages/Python/Advanced
 
 const Packaging: RouteObject[] = [
   {
-    path: '/python/advanced/packaging/distributions',
+    path: '/languages/python/advanced/packaging/distributions',
     element: <Distributions />,
   },
   {
-    path: '/python/advanced/packaging/publishing',
+    path: '/languages/python/advanced/packaging/publishing',
     element: <Publishing />,
   },
 ];

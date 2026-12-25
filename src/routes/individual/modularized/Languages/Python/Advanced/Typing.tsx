@@ -6,11 +6,11 @@ const TypeNarrowingAndTypedDict = lazy(() => import('@/pages/mainTabs/Languages/
 
 const Typing: RouteObject[] = [
   {
-    path: '/python/advanced/typing/generics-protocols',
+    path: '/languages/python/advanced/typing/generics-and-protocols',
     element: <GenericsAndProtocols />,
   },
   {
-    path: '/python/advanced/typing/narrowing-typeddict',
+    path: '/languages/python/advanced/typing/narrowing-and-typeddict',
     element: <TypeNarrowingAndTypedDict />,
   },
 ];

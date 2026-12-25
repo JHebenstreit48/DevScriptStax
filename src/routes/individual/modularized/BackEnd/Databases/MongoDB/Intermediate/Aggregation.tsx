@@ -8,7 +8,7 @@ const Optimization = lazy(() => import('@/pages/mainTabs/BackEnd/Databases/Mongo
 
 const Aggregation: RouteObject[] = [
   {
-    path: '/mongodb/intermediate/aggregation/overview',
+    path: '/mongodb/intermediate/aggregation/introduction',
     element: <Overview />,
   },
   {
@@ -20,7 +20,7 @@ const Aggregation: RouteObject[] = [
     element: <Operators />,
   },
   {
-    path: '/mongodb/intermediate/aggregation/performance',
+    path: '/mongodb/intermediate/aggregation/optimization',
     element: <Optimization />,
   },
 ];

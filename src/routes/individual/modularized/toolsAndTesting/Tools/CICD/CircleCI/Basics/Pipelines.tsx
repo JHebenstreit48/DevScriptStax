@@ -7,7 +7,7 @@ const BuildingAndDeployingApplications = lazy(() => import('@/pages/mainTabs/too
 
 const Pipelines: RouteObject[] = [
   {
-    path: '/ci-cd/circle-ci/basic/pipelines/pipelines',
+    path: '/ci-cd/circle-ci/basics/pipelines/pipelines',
     element: <CreatingCICDPipelines />,
   },
   {

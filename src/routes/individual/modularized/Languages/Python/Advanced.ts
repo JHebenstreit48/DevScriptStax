@@ -6,6 +6,7 @@ import Concurrency from '@/routes/individual/modularized/Languages/Python/Advanc
 import Performance from '@/routes/individual/modularized/Languages/Python/Advanced/Performance';
 import Metaprogramming from '@/routes/individual/modularized/Languages/Python/Advanced/Metaprogramming';
 import Packaging from '@/routes/individual/modularized/Languages/Python/Advanced/Packaging';
+import WebAndAPIs from '@/routes/individual/modularized/Languages/Python/Advanced/webAndAPIs';
 
 const Advanced: RouteObject[] = [
   ...DataModel,
@@ -14,6 +15,7 @@ const Advanced: RouteObject[] = [
   ...Performance,
   ...Metaprogramming,
   ...Packaging,
+  ...WebAndAPIs,
 ];
 
 export default Advanced;

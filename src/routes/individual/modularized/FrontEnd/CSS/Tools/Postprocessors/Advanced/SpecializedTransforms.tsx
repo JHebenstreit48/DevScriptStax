@@ -1,8 +1,8 @@
 import { lazy } from 'react';
 import { RouteObject } from 'react-router-dom';
 
-const RTL = lazy(() => import('@/pages/mainTabs/FrontEnd/CSS/Tools/Postprocessors/Advanced/SpecializedTransforms/RTL'));
-const MediaQueryPacking = lazy(() => import('@/pages/mainTabs/FrontEnd/CSS/Tools/Postprocessors/Advanced/SpecializedTransforms/MediaQueryPacking'));
+const RTL = lazy(() => import('@/pages/mainTabs/FrontEnd/CSS/Tools/Postprocessors/foundations/advanced/specializedTransforms/RTL'));
+const MediaQueryPacking = lazy(() => import('@/pages/mainTabs/FrontEnd/CSS/Tools/Postprocessors/foundations/advanced/specializedTransforms/MediaQueryPacking'));
 
 const SpecializedTransforms: RouteObject[] = [
   {

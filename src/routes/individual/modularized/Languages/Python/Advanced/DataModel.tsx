@@ -6,11 +6,11 @@ const IteratorsAndGenerators = lazy(() => import('@/pages/mainTabs/Languages/Pyt
 
 const DataModel: RouteObject[] = [
   {
-    path: '/python/advanced/datamodel/dunder-methods',
+    path: '/languages/python/advanced/data-model/dunder-methods',
     element: <DunderMethods />,
   },
   {
-    path: '/python/advanced/datamodel/iterators-generators',
+    path: '/languages/python/advanced/data-model/iterators-and-generators',
     element: <IteratorsAndGenerators />,
   },
 ];

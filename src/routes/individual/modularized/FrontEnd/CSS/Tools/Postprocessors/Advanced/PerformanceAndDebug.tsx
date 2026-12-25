@@ -1,8 +1,8 @@
 import { lazy } from 'react';
 import { RouteObject } from 'react-router-dom';
 
-const SourceMapsAndDiagnostics = lazy(() => import('@/pages/mainTabs/FrontEnd/CSS/Tools/Postprocessors/Advanced/PerformanceAndDebug/SourceMapsAndDiagnostics'));
-const CachingAndParallel = lazy(() => import('@/pages/mainTabs/FrontEnd/CSS/Tools/Postprocessors/Advanced/PerformanceAndDebug/CachingAndParallel'));
+const SourceMapsAndDiagnostics = lazy(() => import('@/pages/mainTabs/FrontEnd/CSS/Tools/Postprocessors/foundations/advanced/performanceAndDebug/SourceMapsAndDiagnostics'));
+const CachingAndParallel = lazy(() => import('@/pages/mainTabs/FrontEnd/CSS/Tools/Postprocessors/foundations/advanced/performanceAndDebug/CachingAndParallel'));
 
 const PerformanceAndDebug: RouteObject[] = [
   {

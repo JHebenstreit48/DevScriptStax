@@ -7,15 +7,15 @@ const MemoryManagement = lazy(() => import('@/pages/mainTabs/Languages/Python/Ad
 
 const Performance: RouteObject[] = [
   {
-    path: '/python/advanced/performance/optimization',
+    path: '/languages/python/advanced/performance/optimization',
     element: <Optimization />,
   },
   {
-    path: '/python/advanced/performance/profiling',
+    path: '/languages/python/advanced/performance/profiling',
     element: <Profiling />,
   },
   {
-    path: '/python/advanced/performance/memory',
+    path: '/languages/python/advanced/performance/memory',
     element: <MemoryManagement />,
   },
 ];

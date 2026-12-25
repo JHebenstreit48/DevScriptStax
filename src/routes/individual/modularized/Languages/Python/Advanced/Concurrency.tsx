@@ -7,15 +7,15 @@ const AsyncioPatterns = lazy(() => import('@/pages/mainTabs/Languages/Python/Adv
 
 const Concurrency: RouteObject[] = [
   {
-    path: '/python/advanced/concurrency/multithreading',
+    path: '/languages/python/advanced/concurrency/multithreading',
     element: <Multithreading />,
   },
   {
-    path: '/python/advanced/concurrency/multiprocessing',
+    path: '/languages/python/advanced/concurrency/multiprocessing',
     element: <Multiprocessing />,
   },
   {
-    path: '/python/advanced/concurrency/asyncio-patterns',
+    path: '/languages/python/advanced/concurrency/async-await-and-asyncio',
     element: <AsyncioPatterns />,
   },
 ];

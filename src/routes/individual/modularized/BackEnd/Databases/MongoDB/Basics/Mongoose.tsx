@@ -29,7 +29,7 @@ const PopulateAndRelationships = lazy(
 
 const Mongoose: RouteObject[] = [
   {
-    path: '/mongodb/basics/mongoose/overview',
+    path: '/mongodb/basics/mongoose/introduction',
     element: <Overview />,
   },
   {

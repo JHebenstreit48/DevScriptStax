@@ -16,11 +16,11 @@ const ControlFlow = lazy(
 
 const Fundamentals: RouteObject[] = [
   {
-    path: '/python/basics/fundamentals/basics-and-syntax',
+    path: '/languages/python/basics/fundamentals/basics-and-syntax',
     element: <BasicsAndSyntax />,
   },
   {
-    path: '/python/basics/fundamentals/control-flow',
+    path: '/languages/python/basics/fundamentals/control-flow',
     element: <ControlFlow />,
   },
 ];
