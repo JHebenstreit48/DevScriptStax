@@ -38,7 +38,9 @@ function main() {
 
   applyAddressFixes(fixes);
   applyRoutes(newRoutes);
-  applyConnections(connections, routeFiles);
+
+  // Plan these again, because the steps above may have changed the same files
+  applyConnections(planConnections(routeFiles), routeFiles);
 
   const changes = fixes.length + newRoutes.length + connections.length;
   console.log(changes ? '\nDone.' : '\nNothing needed to change.');

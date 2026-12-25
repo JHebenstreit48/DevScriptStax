@@ -6,7 +6,7 @@ import { componentNameFor } from '@/scripts/shared/utils/naming';
 import { connectedFiles } from '@/scripts/shared/index/routeIndex';
 import { readRouteFile } from '@/scripts/shared/index/routeFile';
 import { relRoute } from '@/scripts/shared/index/routeChain';
-import { parentFor } from '@/scripts/routes/routeParent';
+import { makeParentFinder } from '@/scripts/routes/routeParent';
 import * as combiner from '@/scripts/routes/combiner';
 
 export type Connection = {
@@ -21,6 +21,7 @@ export type Connection = {
 export function planConnections(routeFiles: string[]): Connection[] {
   const done = connectedFiles();
   const changes = new Map<string, Connection>();
+  const parentFor = makeParentFinder();
 
   const open = (file: string, name: string): Connection => {
     const old = exists(file) ? readText(file) : '';
@@ -35,6 +36,8 @@ export function planConnections(routeFiles: string[]): Connection[] {
     done.add(file);
 
     const parent = parentFor(file);
+    if (!parent) throw new Error(`Add this to routes/index.tsx by hand first: ${relRoute(file)}`);
+
     const isImported = exists(parent) && readRouteFile(parent).imports.includes(file);
 
     if (!isImported) {

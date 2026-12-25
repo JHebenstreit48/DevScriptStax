@@ -1,5 +1,6 @@
 import path from 'node:path';
 
+import { componentNameFor } from '@/scripts/shared/utils/naming';
 import { relRoute } from '@/scripts/shared/index/routeChain';
 
 export const routeImport = (file: string) => `@/routes/${relRoute(file).replace(/\.tsx?$/, '')}`;
@@ -12,6 +13,10 @@ export function switchedOffName(text: string, file: string): string | null {
   const line = new RegExp(`^\\s*//\\s*import\\s+(\\w+)\\s+from\\s+['"]@/?routes/${target}['"]`, 'm');
   return text.match(line)?.[1] ?? null;
 }
+
+/** Every route path that is commented out in a file */
+export const switchedOffPaths = (text: string): string[] =>
+  [...text.matchAll(/^\s*\/\/\s*import\s+\w+\s+from\s+['"]@\/?routes\/([^'"]+)['"]/gm)].map((m) => m[1]);
 
 /** Every "...Name" needs a comma after it once another one follows */
 const withCommas = (text: string) => text.replace(/^(\s*\.\.\.\w+)[ \t]*$/gm, '$1,');
@@ -36,8 +41,9 @@ export default ${name};
 
 /** Import a route file and add it to the end of the list */
 export function addToCombiner(text: string, name: string, file: string): string {
-  const taken = new RegExp(`\\b(const|import) ${name}\\b`).test(text);
-  const safeName = taken ? `${name}Routes` : name;
+  const isTaken = (n: string) => new RegExp(`^\\s*(const|import) ${n}\\b`, 'm').test(text);
+  const longName = `${componentNameFor(path.basename(path.dirname(file)))}${name}`;
+  const safeName = [name, longName].find((n) => !isTaken(n)) ?? `${longName}Routes`;
   const line = `import ${safeName} from '${routeImport(file)}';`;
 
   const list = text.search(/const \w+: RouteObject\[\] = \[/);
