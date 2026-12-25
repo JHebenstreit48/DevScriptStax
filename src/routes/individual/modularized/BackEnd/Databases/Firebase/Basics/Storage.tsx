@@ -9,7 +9,7 @@ const AuditingAndFileCounts = lazy(() => import('@/pages/mainTabs/BackEnd/Databa
 
 const Storage: RouteObject[] = [
   {
-    path: '/firebase/basics/storage/overview',
+    path: '/firebase/basics/storage/introduction',
     element: <Overview />,
   },
   {

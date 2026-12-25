@@ -1,61 +1,18 @@
 import type { Subpage } from '@/types/navigation';
 
+import Fundamentals from '@/navigation/individual/modularized/BackEnd/GraphQLAndApollo/Apollo/ApolloClient/Basics/fundamentals';
+import Queries from '@/navigation/individual/modularized/BackEnd/GraphQLAndApollo/Apollo/ApolloClient/Basics/queries';
+import Mutations from '@/navigation/individual/modularized/BackEnd/GraphQLAndApollo/Apollo/ApolloClient/Basics/mutations';
+import Cache from '@/navigation/individual/modularized/BackEnd/GraphQLAndApollo/Apollo/ApolloClient/Basics/cache';
+
 const ClientBasics: Subpage = {
-  name: "Basics",
+  name: 'Basics',
   subpages: [
-    {
-      name: "Fundamentals",
-      subpages: [
-        {
-          name: "Introduction",
-          path: "/apollo/client/basics/fundamentals/introduction"
-        },
-        {
-          name: "Install & Setup",
-          path: "/apollo/client/basics/fundamentals/install-setup"
-        }
-      ]
-    },
-    {
-      name: "Queries",
-      subpages: [
-        {
-          name: "useQuery",
-          path: "/apollo/client/basics/queries/usequery"
-        },
-        {
-          name: "Variables & Headers",
-          path: "/apollo/client/basics/queries/variables-headers"
-        }
-      ]
-    },
-    {
-      name: "Mutations",
-      subpages: [
-        {
-          name: "useMutation",
-          path: "/apollo/client/basics/mutations/usemutation"
-        },
-        {
-          name: "Optimistic UI",
-          path: "/apollo/client/basics/mutations/optimistic-ui"
-        }
-      ]
-    },
-    {
-      name: "Cache Basics",
-      subpages: [
-        {
-          name: "Store",
-          path: "/apollo/client/basics/cache/store"
-        },
-        {
-          name: "Normalization",
-          path: "/apollo/client/basics/cache/normalization"
-        }
-      ]
-    }
-  ]
+    Fundamentals,
+    Queries,
+    Mutations,
+    Cache,
+  ],
 };
 
 export default ClientBasics;

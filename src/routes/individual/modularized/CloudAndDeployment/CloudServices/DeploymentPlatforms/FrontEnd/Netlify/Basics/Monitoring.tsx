@@ -6,11 +6,11 @@ const DebuggingDeploys = lazy(() => import('@/pages/mainTabs/CloudAndDeployment/
 
 const Monitoring: RouteObject[] = [
   {
-    path: '/netlify/basics/monitoring/logs-metrics',
+    path: '/cloud-services/deployment/front-end/netlify/basics/monitoring/logs-metrics',
     element: <LogsAndMetrics />,
   },
   {
-    path: '/netlify/basics/monitoring/debugging-deploys',
+    path: '/cloud-services/deployment/front-end/netlify/basics/monitoring/debugging-deploys',
     element: <DebuggingDeploys />,
   },
 ];

@@ -5,20 +5,26 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    
     "build": "vite build",
+
     "lint": "eslint .",
+
     "preview": "vite preview",
+
     "clean": "del-cli \"dist\" \"src/**/*.js\"",
+
     "cypress:open": "cypress open",
     "cypress:run": "cypress run",
+
+    "gen:check": "tsx -r tsconfig-paths/register src/scripts/cli/check.ts",
     "gen:report": "tsx -r tsconfig-paths/register src/scripts/cli/report.ts",
-    "gen:all": "tsx -r tsconfig-paths/register src/scripts/cli/gen-all.ts",
+    "gen:nav": "tsx -r tsconfig-paths/register src/scripts/navigation/gen-nav.ts",
+    "gen:nav:dry": "tsx -r tsconfig-paths/register src/scripts/navigation/gen-nav.ts --dry-run",
     "gen:pages": "tsx -r tsconfig-paths/register src/scripts/pages/gen-pages.ts",
-    "gen:pages:all": "tsx -r tsconfig-paths/register src/scripts/pages/gen-pages.ts",
+    "gen:pages:dry": "tsx -r tsconfig-paths/register src/scripts/pages/gen-pages.ts --dry-run",
     "gen:routes": "tsx -r tsconfig-paths/register src/scripts/routes/gen-routes.ts",
-    "gen:routes:all": "tsx -r tsconfig-paths/register src/scripts/routes/gen-routes.ts",
-    "gen:stitch": "tsx -r tsconfig-paths/register src/scripts/routes/gen-stitch.ts",
-    "gen:stitch:all": "tsx -r tsconfig-paths/register src/scripts/routes/gen-stitch.ts"
+    "gen:routes:dry": "tsx -r tsconfig-paths/register src/scripts/routes/gen-routes.ts --dry-run"
   },
   "dependencies": {
     "@fortawesome/free-brands-svg-icons": "^7.1.0",

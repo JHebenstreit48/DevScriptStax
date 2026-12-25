@@ -4,16 +4,16 @@ const CoreConcepts: Subpage = {
   name: "Core Concepts",
   subpages: [
     {
-      name: "Variables and Types",
-      path: "/python/basics/core-concepts/variables-and-types",
+      name: "Variables & Types",
+      path: "/languages/python/basics/core-concepts/variables-and-types",
     },
     {
-      name: "Functions and Modules",
-      path: "/python/basics/core-concepts/functions-and-modules",
+      name: "Functions & Modules",
+      path: "/languages/python/basics/core-concepts/functions-and-modules",
     },
     {
       name: "OOP",
-      path: "/python/basics/core-concepts/oop",
+      path: "/languages/python/basics/core-concepts/oop",
     },
   ],
 };

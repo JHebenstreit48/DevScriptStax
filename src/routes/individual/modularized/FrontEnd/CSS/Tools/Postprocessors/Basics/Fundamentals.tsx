@@ -1,8 +1,8 @@
 import { lazy } from 'react';
 import { RouteObject } from 'react-router-dom';
 
-const Introduction = lazy(() => import('@/pages/mainTabs/FrontEnd/CSS/Tools/Postprocessors/Basics/Fundamentals/Introduction'));
-const PostVsPre = lazy(() => import('@/pages/mainTabs/FrontEnd/CSS/Tools/Postprocessors/Basics/Fundamentals/PostVsPre'));
+const Introduction = lazy(() => import('@/pages/mainTabs/FrontEnd/CSS/Tools/Postprocessors/foundations/basics/fundamentals/Introduction'));
+const PostVsPre = lazy(() => import('@/pages/mainTabs/FrontEnd/CSS/Tools/Postprocessors/foundations/basics/fundamentals/PostVsPre'));
 
 const Fundamentals: RouteObject[] = [
   {

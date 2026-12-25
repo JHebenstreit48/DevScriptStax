@@ -6,7 +6,7 @@ const MonoreposAndMultiService = lazy(() => import('@/pages/mainTabs/CloudAndDep
 
 const Blueprints: RouteObject[] = [
   {
-    path: '/render/advanced/blueprints/intro',
+    path: '/render/advanced/blueprints/render-yaml',
     element: <RenderYaml />,
   },
   {

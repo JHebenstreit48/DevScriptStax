@@ -1,61 +1,18 @@
 import type { Subpage } from '@/types/navigation';
 
+import Integration from '@/navigation/individual/modularized/FrontEnd/CSS/Tools/Frameworks/ReactBootstrap/Advanced/integration';
+import Theming from '@/navigation/individual/modularized/FrontEnd/CSS/Tools/Frameworks/ReactBootstrap/Advanced/theming';
+import SSRAndCodeSplit from '@/navigation/individual/modularized/FrontEnd/CSS/Tools/Frameworks/ReactBootstrap/Advanced/ssrAndCodeSplit';
+import A11yAndTesting from '@/navigation/individual/modularized/FrontEnd/CSS/Tools/Frameworks/ReactBootstrap/Advanced/a11yAndTesting';
+
 const Advanced: Subpage = {
-  name: "Advanced",
+  name: 'Advanced',
   subpages: [
-    {
-      name: "Integration",
-      subpages: [
-        {
-          name: "Routing (NavLink)",
-          path: "/frameworks/react-bootstrap/advanced/integration/routing-navlink"
-        },
-        {
-          name: "Forms & Validation",
-          path: "/frameworks/react-bootstrap/advanced/integration/forms-and-validation"
-        }
-      ]
-    },
-    {
-      name: "Theming",
-      subpages: [
-        {
-          name: "CSS Vars & Overrides",
-          path: "/frameworks/react-bootstrap/advanced/theming/css-vars-and-overrides"
-        },
-        {
-          name: "Custom Components",
-          path: "/frameworks/react-bootstrap/advanced/theming/custom-components"
-        }
-      ]
-    },
-    {
-      name: "SSR & Code Split",
-      subpages: [
-        {
-          name: "SSR Considerations",
-          path: "/frameworks/react-bootstrap/advanced/ssr-and-code-split/ssr-considerations"
-        },
-        {
-          name: "Tree-Shaking Imports",
-          path: "/frameworks/react-bootstrap/advanced/ssr-and-code-split/tree-shaking-imports"
-        }
-      ]
-    },
-    {
-      name: "A11y & Testing",
-      subpages: [
-        {
-          name: "Accessibility",
-          path: "/frameworks/react-bootstrap/advanced/a11y-and-testing/accessibility"
-        },
-        {
-          name: "Component Testing",
-          path: "/frameworks/react-bootstrap/advanced/a11y-and-testing/component-testing"
-        }
-      ]
-    }
-  ]
+    Integration,
+    Theming,
+    SSRAndCodeSplit,
+    A11yAndTesting,
+  ],
 };
 
 export default Advanced;

@@ -1,52 +1,16 @@
 import type { Subpage } from '@/types/navigation';
 
+import Fundamentals from '@/navigation/individual/modularized/toolsAndTesting/Tools/EnvVariables/Basics/fundamentals';
+import Loading from '@/navigation/individual/modularized/toolsAndTesting/Tools/EnvVariables/Basics/loading';
+import Scopes from '@/navigation/individual/modularized/toolsAndTesting/Tools/EnvVariables/Basics/scopes';
+
 const Basics: Subpage = {
-  name: "Basics",
+  name: 'Basics',
   subpages: [
-    {
-      name: "Fundamentals",
-      subpages: [
-        {
-          name: "Introduction",
-          path: "/environment/basics/fundamentals/what-are-env-vars"
-        },
-        {
-          name: "File Conventions",
-          path: "/environment/basics/fundamentals/file-conventions"
-        },
-        {
-          name: "Naming & Prefixes",
-          path: "/environment/basics/fundamentals/naming-and-prefixes"
-        }
-      ]
-    },
-    {
-      name: "Loading",
-      subpages: [
-        {
-          name: "OS & Shell",
-          path: "/environment/basics/loading/os-and-shell"
-        },
-        {
-          name: ".env Files",
-          path: "/environment/basics/loading/dotenv-files"
-        }
-      ]
-    },
-    {
-      name: "Scopes",
-      subpages: [
-        {
-          name: "Build vs Runtime",
-          path: "/environment/basics/scopes/build-vs-runtime"
-        },
-        {
-          name: "Client vs Server",
-          path: "/environment/basics/scopes/client-vs-server"
-        }
-      ]
-    }
-  ]
+    Fundamentals,
+    Loading,
+    Scopes,
+  ],
 };
 
 export default Basics;

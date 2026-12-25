@@ -7,7 +7,7 @@ const DataFlow = lazy(() => import('@/pages/mainTabs/FrontEnd/Redux/Basics/Funda
 
 const Fundamentals: RouteObject[] = [
   {
-    path: '/redux/basics/fundamentals/Introduction',
+    path: '/redux/basics/fundamentals/introduction',
     element: <Introduction />,
   },
   {

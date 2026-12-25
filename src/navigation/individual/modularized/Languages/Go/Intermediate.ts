@@ -1,65 +1,18 @@
 import type { Subpage } from '@/types/navigation';
 
+import Web from '@/navigation/individual/modularized/Languages/Go/Intermediate/web';
+import Data from '@/navigation/individual/modularized/Languages/Go/Intermediate/data';
+import Database from '@/navigation/individual/modularized/Languages/Go/Intermediate/database';
+import Config from '@/navigation/individual/modularized/Languages/Go/Intermediate/config';
+
 const Intermediate: Subpage = {
-  name: "Intermediate",
+  name: 'Intermediate',
   subpages: [
-    {
-      name: "Web APIs (Go)",
-      subpages: [
-        {
-          name: "net/http Server",
-          path: "/go/intermediate/web/net-http-server"
-        },
-        {
-          name: "Routing & Middleware",
-          path: "/go/intermediate/web/routing-middleware"
-        },
-        {
-          name: "JSON (encoding/json)",
-          path: "/go/intermediate/web/encoding-json"
-        }
-      ]
-    },
-    {
-      name: "Data & I/O (Go)",
-      subpages: [
-        {
-          name: "File I/O",
-          path: "/go/intermediate/data/file-io"
-        },
-        {
-          name: "Streams & Bufio",
-          path: "/go/intermediate/data/streams-bufio"
-        }
-      ]
-    },
-    {
-      name: "Database (Go)",
-      subpages: [
-        {
-          name: "database/sql Basics",
-          path: "/go/intermediate/database/sql-basics"
-        },
-        {
-          name: "Drivers & ORM",
-          path: "/go/intermediate/database/drivers-orm"
-        }
-      ]
-    },
-    {
-      name: "Config (Go)",
-      subpages: [
-        {
-          name: "Env Vars (os, flag)",
-          path: "/go/intermediate/config/env-vars"
-        },
-        {
-          name: "Config Files (viper)",
-          path: "/go/intermediate/config/config-files"
-        }
-      ]
-    }
-  ]
+    Web,
+    Data,
+    Database,
+    Config,
+  ],
 };
 
 export default Intermediate;

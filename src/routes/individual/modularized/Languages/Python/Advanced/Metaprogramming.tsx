@@ -6,11 +6,11 @@ const Metaclasses = lazy(() => import('@/pages/mainTabs/Languages/Python/Advance
 
 const Metaprogramming: RouteObject[] = [
   {
-    path: '/python/advanced/metaprogramming/decorators-descriptors',
+    path: '/languages/python/advanced/metaprogramming/decorators-and-descriptors',
     element: <DecoratorsAndDescriptors />,
   },
   {
-    path: '/python/advanced/metaprogramming/metaclasses',
+    path: '/languages/python/advanced/metaprogramming/metaclasses',
     element: <Metaclasses />,
   },
 ];

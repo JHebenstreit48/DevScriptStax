@@ -6,11 +6,11 @@ const RollbacksAndLocks = lazy(() => import('@/pages/mainTabs/CloudAndDeployment
 
 const Deploys: RouteObject[] = [
   {
-    path: '/netlify/basics/deploys/previews-branches',
+    path: '/cloud-services/deployment/front-end/netlify/basics/deploys/previews-branches',
     element: <DeployPreviewsAndBranches />,
   },
   {
-    path: '/netlify/basics/deploys/rollbacks-locks',
+    path: '/cloud-services/deployment/front-end/netlify/basics/deploys/rollbacks-locks',
     element: <RollbacksAndLocks />,
   },
 ];

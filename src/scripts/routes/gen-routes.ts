@@ -1,33 +1,49 @@
 import pages from '@/domain/navigation/mainTabs';
-import type { Subpage } from '@/types/navigation/Subpage';
+import type { Subpage } from '@/types/navigation';
 
 import { parseArgs } from '@/scripts/shared/args';
-import { generateLeafLazyRoutes } from '@/scripts/routes/routesLeaf';
+import { inScope } from '@/scripts/shared/utils/scope';
+import { flattenNav } from '@/scripts/shared/model/flattenNav';
+import { checkLinks } from '@/scripts/shared/model/linkStatus';
+import { buildRouteIndex } from '@/scripts/shared/index/routeIndex';
+import { locateLinks } from '@/scripts/pages/pageFile';
+import { applyAddressFixes, planAddressFixes } from '@/scripts/routes/fixAddresses';
+import { applyRoutes, planRoutes } from '@/scripts/routes/createRoutes';
+import { applyConnections, planConnections } from '@/scripts/routes/connectRoutes';
+import { printPlan } from '@/scripts/routes/printPlan';
 
 function main() {
-  const args = parseArgs(process.argv.slice(2));
+  const { within, dryRun } = parseArgs(process.argv.slice(2));
 
-  const result = generateLeafLazyRoutes(pages as unknown as Subpage[], {
-    tab: args.tab,
-    topic: args.topic,
-    within: args.within,
-    dryRun: args.dryRun,
-    limit: args.limit,
-  });
+  const routes = buildRouteIndex();
+  const allLinks = locateLinks(flattenNav(pages as unknown as Subpage[]), routes);
 
-  // if (args.dryRun) {
-  //   for (const p of result.wouldWrite) console.log(`[dry-run] would write ${p}`);
-  // } else {
-  //   for (const p of result.wrote) console.log(`wrote ${p}`);
-  // }
-
-  console.log(
-    `gen:routes tab=${args.tab ?? '(all)'} topic=${args.topic ?? '(all)'} within=${args.within ?? '(all)'} dryRun=${!!args.dryRun}`
+  const wanted = new Set(
+    allLinks.filter((l) => inScope(l.markdownFilePath, within)).map((l) => l.urlPath)
   );
-  console.log(`Wrote: ${result.wrote.length}`);
-  console.log(`Skipped (already existed): ${result.skipped.length}`);
-  console.log(`Would write: ${result.wouldWrite.length}`);
-  if (args.limit) console.log(`Limit: ${args.limit}`);
+  const links = checkLinks(allLinks, routes).filter((l) => wanted.has(l.urlPath));
+
+  const noRoute = new Set(links.filter((l) => l.status === 'noRoute').map((l) => l.urlPath));
+
+  const fixes = planAddressFixes(links, routes);
+  const newRoutes = planRoutes(allLinks, routes, noRoute);
+
+  // Every route file these links need, including the ones about to be created
+  const existing = links.flatMap((l) => (l.routeFile && l.status !== 'noPage' ? [l.routeFile] : []));
+  const routeFiles = [...new Set([...existing, ...newRoutes.map((r) => r.routeFile)])];
+  const connections = planConnections(routeFiles);
+
+  printPlan(fixes, newRoutes, connections);
+  if (dryRun) return console.log('\nPreview only. Nothing was changed.');
+
+  applyAddressFixes(fixes);
+  applyRoutes(newRoutes);
+
+  // Plan these again, because the steps above may have changed the same files
+  applyConnections(planConnections(routeFiles), routeFiles);
+
+  const changes = fixes.length + newRoutes.length + connections.length;
+  console.log(changes ? '\nDone.' : '\nNothing needed to change.');
 }
 
 main();

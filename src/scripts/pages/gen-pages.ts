@@ -1,92 +1,74 @@
 import path from 'node:path';
+
 import pages from '@/domain/navigation/mainTabs';
-import type { Subpage } from '@/types/navigation/Subpage';
+import type { Subpage } from '@/types/navigation';
 
-import { parseArgs, matchesFilter } from '@/scripts/shared/args';
-import { flattenNav } from '../shared/model/flattenNav';
-import { derive } from '@/scripts/shared/model/derive';
-import { createPageIfMissing } from '@/scripts/pages/pages';
-import { config } from '@/scripts/shared/config';
-import { matchesWithin } from '@/scripts/shared/utils/within';
+import { parseArgs } from '@/scripts/shared/args';
+import { writeText } from '@/scripts/shared/utils/fs';
+import { inScope } from '@/scripts/shared/utils/scope';
+import { flattenNav } from '@/scripts/shared/model/flattenNav';
+import { checkLinks } from '@/scripts/shared/model/linkStatus';
+import { buildRouteIndex } from '@/scripts/shared/index/routeIndex';
+import { loadNotes } from '@/scripts/pages/notesList';
+import { locateLinks } from '@/scripts/pages/pageFile';
+import { pagesRoot } from '@/scripts/pages/pageFolders';
+import { planPage, type PlannedPage } from '@/scripts/pages/planPages';
+import { applyMoves, planMoves } from '@/scripts/pages/movePages';
+import { findEmptyFolders, removeEmptyFolders } from '@/scripts/pages/emptyFolders';
 
-function main() {
-  const args = parseArgs(process.argv.slice(2));
-  const limit = args.limit ?? config.defaultLimit;
+const rel = (file: string) => path.relative(pagesRoot, file).replace(/\\/g, '/');
 
-  const leaves = flattenNav(pages as unknown as Subpage[]);
-  const derived = leaves
-    .filter((l) => matchesWithin(args.within, l.crumbs))
-    .map((l) => derive(l))
-    .filter((d) => matchesFilter({ tab: args.tab, topic: args.topic }, d));
+async function main() {
+  const { within, dryRun } = parseArgs(process.argv.slice(2));
 
-  // Group by leaf folder (directory containing the .tsx pages)
-  const groupCounts = new Map<string, number>();
-  const groupStems = new Map<string, Set<string>>();
+  const routes = buildRouteIndex();
+  const allLinks = locateLinks(flattenNav(pages as unknown as Subpage[]), routes);
+  const notes = await loadNotes();
 
-  for (const d of derived) {
-    const leafFolder = path.dirname(d.pageFsPath);
-
-    groupCounts.set(leafFolder, (groupCounts.get(leafFolder) ?? 0) + 1);
-
-    const set = groupStems.get(leafFolder) ?? new Set<string>();
-    set.add(d.componentName); // stems = component names
-    groupStems.set(leafFolder, set);
-  }
-
-  let created = 0;
-  let skipped = 0;
-
-  for (const d of derived) {
-    if (created >= limit) break;
-
-    const leafFolderFsPath = path.dirname(d.pageFsPath);
-    const leafFolderParentFsPath = path.dirname(leafFolderFsPath);
-    const expectedLeafCount = groupCounts.get(leafFolderFsPath) ?? 1;
-    const expectedStems = groupStems.get(leafFolderFsPath) ?? new Set([d.componentName]);
-
-    const res = createPageIfMissing({
-      pageFsPath: d.pageFsPath,
-      componentName: d.componentName,
-      markdownFilePath: d.markdownFilePath,
-      pageTitle: d.pageTitle,
-      expectedLeafCount,
-      expectedStems,
-      leafFolderFsPath,
-      leafFolderParentFsPath,
-      dryRun: args.dryRun,
-    });
-
-    if (res === 'created') {
-      created++;
-
-      // ✅ Only print details in dry-run so it stays noise-free
-      if (args.dryRun) {
-        console.log(`[dry-run] would create: ${d.pageFsPath}`);
-        console.log(`          import: ${d.pageImportPath}`);
-        console.log(`          url:    ${d.urlPath}`);
-        console.log(
-          `          crumbs: ${[
-            d.sectionCrumb,
-            d.topicCrumb,
-            ...d.groupFolders,
-            d.componentName,
-          ].join(' > ')}`
-        );
-        console.log('');
-      }
-    } else {
-      skipped++;
-    }
-  }
-
-  console.log(
-    `gen:pages tab=${args.tab ?? '(all)'} topic=${args.topic ?? '(all)'} within=${
-      args.within ?? '(all)'
-    } dryRun=${!!args.dryRun}`
+  // --within can use the menu's names or the real folder names
+  const links = allLinks.filter(
+    (l) => inScope(l.markdownFilePath, within) || inScope(rel(l.pageFsPath), within)
   );
-  console.log(`Created: ${created}`);
-  console.log(`Skipped (already existed): ${skipped}`);
-  if (created >= limit) console.log(`Stopped early due to --limit ${limit}`);
+
+  const missing = new Set(
+    checkLinks(allLinks, routes)
+      .filter((l) => l.status === 'noPage')
+      .map((l) => l.urlPath)
+  );
+
+  const planned: PlannedPage[] = [];
+
+  for (const { leaf, pageFsPath } of links) {
+    const page = missing.has(leaf.urlPath) ? planPage(leaf, pageFsPath, notes) : null;
+    if (page) planned.push(page);
+  }
+
+  const moves = planMoves(links, routes);
+  const emptyFolders = findEmptyFolders({
+    added: [...planned.map((p) => p.file), ...moves.map((m) => m.to)],
+    removed: moves.map((m) => m.from),
+  }).filter((dir) => inScope(rel(dir), within));
+
+  for (const m of moves) console.log(`  > move   ${rel(m.from)}\n        to ${rel(m.to)}`);
+  for (const p of planned) {
+    const note = p.hasNote ? '  (note is written)' : '';
+    console.log(`${p.isNew ? '  + new  ' : '  ~ fill '} ${rel(p.file)}${note}`);
+  }
+  for (const dir of emptyFolders) console.log(`  - empty folder ${rel(dir)}`);
+
+  console.log(`\nPages to move: ${moves.length}`);
+  console.log(`New pages: ${planned.filter((p) => p.isNew).length}`);
+  console.log(`Empty pages to fill in: ${planned.filter((p) => !p.isNew).length}`);
+  console.log(`Empty folders to remove: ${emptyFolders.length}`);
+
+  if (dryRun) return console.log('\nPreview only. Nothing was changed.');
+
+  applyMoves(moves);
+  for (const { file, content } of planned) writeText(file, content);
+  removeEmptyFolders(emptyFolders);
+
+  const changes = moves.length + planned.length + emptyFolders.length;
+  console.log(changes ? '\nDone.' : '\nNothing needed to change.');
 }
 
 main();

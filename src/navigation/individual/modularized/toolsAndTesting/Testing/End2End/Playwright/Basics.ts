@@ -1,69 +1,18 @@
 import type { Subpage } from '@/types/navigation';
 
+import Fundamentals from '@/navigation/individual/modularized/toolsAndTesting/Testing/End2End/Playwright/Basics/fundamentals';
+import Authoring from '@/navigation/individual/modularized/toolsAndTesting/Testing/End2End/Playwright/Basics/authoring';
+import FixturesNetwork from '@/navigation/individual/modularized/toolsAndTesting/Testing/End2End/Playwright/Basics/fixturesNetwork';
+import Running from '@/navigation/individual/modularized/toolsAndTesting/Testing/End2End/Playwright/Basics/running';
+
 const Basics: Subpage = {
-  name: "Basics",
+  name: 'Basics',
   subpages: [
-    {
-      name: "Fundamentals",
-      subpages: [
-        {
-          name: "Introduction",
-          path: "/testing/e2e/playwright/basics/fundamentals/introduction"
-        },
-        {
-          name: "Install & Setup",
-          path: "/testing/e2e/playwright/basics/fundamentals/install-setup"
-        },
-        {
-          name: "First Test",
-          path: "/testing/e2e/playwright/basics/fundamentals/first-test"
-        },
-        {
-          name: "vs Cypress",
-          path: "/testing/e2e/playwright/basics/fundamentals/vs-cypress"
-        }
-      ]
-    },
-    {
-      name: "Authoring",
-      subpages: [
-        {
-          name: "Locators & Selectors",
-          path: "/testing/e2e/playwright/basics/authoring/selectors"
-        },
-        {
-          name: "UI Interactions",
-          path: "/testing/e2e/playwright/basics/authoring/ui-interactions"
-        }
-      ]
-    },
-    {
-      name: "Fixtures & Network",
-      subpages: [
-        {
-          name: "Fixtures",
-          path: "/testing/e2e/playwright/basics/fixtures-network/fixtures"
-        },
-        {
-          name: "API Mocking",
-          path: "/testing/e2e/playwright/basics/fixtures-network/api-mocking"
-        }
-      ]
-    },
-    {
-      name: "Running",
-      subpages: [
-        {
-          name: "CLI & Config",
-          path: "/testing/e2e/playwright/basics/running/cli-config"
-        },
-        {
-          name: "UI Mode & Headless",
-          path: "/testing/e2e/playwright/basics/running/ui-mode-headless"
-        }
-      ]
-    }
-  ]
+    Fundamentals,
+    Authoring,
+    FixturesNetwork,
+    Running,
+  ],
 };
 
 export default Basics;

@@ -1,48 +1,16 @@
 import type { Subpage } from '@/types/navigation';
 
+import Architecture from '@/navigation/individual/modularized/CloudAndDeployment/CloudProviders/Enterprise/OracleCloud/Advanced/architecture';
+import Automation from '@/navigation/individual/modularized/CloudAndDeployment/CloudProviders/Enterprise/OracleCloud/Advanced/automation';
+import Security from '@/navigation/individual/modularized/CloudAndDeployment/CloudProviders/Enterprise/OracleCloud/Advanced/security';
+
 const Advanced: Subpage = {
-  name: "Advanced",
+  name: 'Advanced',
   subpages: [
-    {
-      name: "Architecture",
-      subpages: [
-        {
-          name: "High Availability & Fault Domains",
-          path: "/cloud-providers/enterprise/oracle-cloud/advanced/architecture/high-availability"
-        },
-        {
-          name: "OKE (Kubernetes Engine)",
-          path: "/cloud-providers/enterprise/oracle-cloud/advanced/architecture/oke"
-        }
-      ]
-    },
-    {
-      name: "Automation & IaC",
-      subpages: [
-        {
-          name: "OCI CLI",
-          path: "/cloud-providers/enterprise/oracle-cloud/advanced/automation/oci-cli"
-        },
-        {
-          name: "Terraform on OCI",
-          path: "/cloud-providers/enterprise/oracle-cloud/advanced/automation/terraform"
-        }
-      ]
-    },
-    {
-      name: "Security & Compliance",
-      subpages: [
-        {
-          name: "Cloud Guard",
-          path: "/cloud-providers/enterprise/oracle-cloud/advanced/security/cloud-guard"
-        },
-        {
-          name: "Vault & Key Management",
-          path: "/cloud-providers/enterprise/oracle-cloud/advanced/security/vault-and-key-management"
-        }
-      ]
-    }
-  ]
+    Architecture,
+    Automation,
+    Security,
+  ],
 };
 
 export default Advanced;

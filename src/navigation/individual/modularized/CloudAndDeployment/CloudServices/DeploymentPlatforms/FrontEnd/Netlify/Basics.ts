@@ -1,103 +1,23 @@
 import type { Subpage } from '@/types/navigation';
 
+import Fundamentals from '@/navigation/individual/modularized/CloudAndDeployment/CloudServices/DeploymentPlatforms/FrontEnd/Netlify/Basics/fundamentals';
+import Setup from '@/navigation/individual/modularized/CloudAndDeployment/CloudServices/DeploymentPlatforms/FrontEnd/Netlify/Basics/setup';
+import BuildsConfig from '@/navigation/individual/modularized/CloudAndDeployment/CloudServices/DeploymentPlatforms/FrontEnd/Netlify/Basics/buildsConfig';
+import Deploys from '@/navigation/individual/modularized/CloudAndDeployment/CloudServices/DeploymentPlatforms/FrontEnd/Netlify/Basics/deploys';
+import RoutingHeaders from '@/navigation/individual/modularized/CloudAndDeployment/CloudServices/DeploymentPlatforms/FrontEnd/Netlify/Basics/routingHeaders';
+import FormsIdentity from '@/navigation/individual/modularized/CloudAndDeployment/CloudServices/DeploymentPlatforms/FrontEnd/Netlify/Basics/formsIdentity';
+import Monitoring from '@/navigation/individual/modularized/CloudAndDeployment/CloudServices/DeploymentPlatforms/FrontEnd/Netlify/Basics/monitoring';
+
 const Basics: Subpage = {
   name: 'Basics',
   subpages: [
-    {
-      name: 'Fundamentals',
-      subpages: [
-        {
-          name: 'Introduction',
-          path: '/cloud-services/deployment/front-end/netlify/basics/fundamentals/introduction',
-        },
-        {
-          name: 'Platform Model',
-          path: '/cloud-services/deployment/front-end/netlify/basics/fundamentals/platform-model',
-        },
-        {
-          name: 'Pricing & Plans',
-          path: '/cloud-services/deployment/front-end/netlify/basics/fundamentals/pricing-plans',
-        },
-      ],
-    },
-    {
-      name: 'Setup',
-      subpages: [
-        {
-          name: 'Account & First Deploy',
-          path: '/cloud-services/deployment/front-end/netlify/basics/setup/account-and-first-deploy',
-        },
-        {
-          name: 'Custom Domain & HTTPS',
-          path: '/cloud-services/deployment/front-end/netlify/basics/setup/custom-domain-https',
-        },
-      ],
-    },
-    {
-      name: 'Builds & Config',
-      subpages: [
-        {
-          name: 'Build Settings (netlify.toml)',
-          path: '/cloud-services/deployment/front-end/netlify/basics/builds-config/build-settings',
-        },
-        {
-          name: 'Env Vars & Secrets',
-          path: '/cloud-services/deployment/front-end/netlify/basics/builds-config/env-vars-secrets',
-        },
-      ],
-    },
-    {
-      name: 'Deploys',
-      subpages: [
-        {
-          name: 'Deploy Previews & Branches',
-          path: '/cloud-services/deployment/front-end/netlify/basics/deploys/previews-branches',
-        },
-        {
-          name: 'Rollbacks & Locks',
-          path: '/cloud-services/deployment/front-end/netlify/basics/deploys/rollbacks-locks',
-        },
-      ],
-    },
-    {
-      name: 'Routing & Headers',
-      subpages: [
-        {
-          name: 'Redirects & Rewrites',
-          path: '/cloud-services/deployment/front-end/netlify/basics/routing-headers/redirects-rewrites',
-        },
-        {
-          name: 'Headers & CORS',
-          path: '/cloud-services/deployment/front-end/netlify/basics/routing-headers/headers-cors',
-        },
-      ],
-    },
-    {
-      name: 'Forms & Identity',
-      subpages: [
-        {
-          name: 'Forms Basics',
-          path: '/cloud-services/deployment/front-end/netlify/basics/forms-identity/forms-basics',
-        },
-        {
-          name: 'Identity Basics',
-          path: '/cloud-services/deployment/front-end/netlify/basics/forms-identity/identity-basics',
-        },
-      ],
-    },
-    {
-      name: 'Monitoring',
-      subpages: [
-        {
-          name: 'Logs & Metrics',
-          path: '/cloud-services/deployment/front-end/netlify/basics/monitoring/logs-metrics',
-        },
-        {
-          name: 'Debugging Deploys',
-          path: '/cloud-services/deployment/front-end/netlify/basics/monitoring/debugging-deploys',
-        },
-      ],
-    },
+    Fundamentals,
+    Setup,
+    BuildsConfig,
+    Deploys,
+    RoutingHeaders,
+    FormsIdentity,
+    Monitoring,
   ],
 };
 

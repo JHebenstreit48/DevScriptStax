@@ -6,11 +6,11 @@ const HeadersAndCORS = lazy(() => import('@/pages/mainTabs/CloudAndDeployment/Cl
 
 const RoutingAndHeaders: RouteObject[] = [
   {
-    path: '/netlify/basics/routing-headers/redirects-rewrites',
+    path: '/cloud-services/deployment/front-end/netlify/basics/routing-headers/redirects-rewrites',
     element: <RedirectsAndRewrites />,
   },
   {
-    path: '/netlify/basics/routing-headers/headers-cors',
+    path: '/cloud-services/deployment/front-end/netlify/basics/routing-headers/headers-cors',
     element: <HeadersAndCORS />,
   },
 ];

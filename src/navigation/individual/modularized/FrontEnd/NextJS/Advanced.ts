@@ -1,43 +1,14 @@
 import type { Subpage } from '@/types/navigation';
 
+import AdvancedGroup from '@/navigation/individual/modularized/FrontEnd/NextJS/Advanced/advanced';
+import Deployment from '@/navigation/individual/modularized/FrontEnd/NextJS/Advanced/deployment';
+
 const Advanced: Subpage = {
   name: 'Advanced',
   subpages: [
-    {
-      name: 'Advanced Features',
-      subpages: [
-        {
-          name: 'Incremental Static Regeneration (ISR)',
-          path: '/nextjs/advanced/isr'
-        },
-        {
-          name: 'Image Optimization',
-          path: '/nextjs/advanced/image-optimization'
-        },
-        {
-          name: 'API Integrations',
-          path: '/nextjs/advanced/api-integrations'
-        },
-        {
-          name: 'Custom Server',
-          path: '/nextjs/advanced/custom-server'
-        }
-      ]
-    },
-    {
-      name: 'Deployment',
-      subpages: [
-        {
-          name: 'Vercel',
-          path: '/nextjs/deployment/vercel'
-        },
-        {
-          name: 'Custom Platforms',
-          path: '/nextjs/deployment/custom-platforms'
-        }
-      ]
-    }
-  ]
+    AdvancedGroup,
+    Deployment,
+  ],
 };
 
 export default Advanced;

@@ -1,74 +1,20 @@
 import type { Subpage } from '@/types/navigation';
 
+import Performance from '@/navigation/individual/modularized/CloudAndDeployment/CloudServices/ServerlessComputing/AzureFunctions/Advanced/performance';
+import NetworkingSecurity from '@/navigation/individual/modularized/CloudAndDeployment/CloudServices/ServerlessComputing/AzureFunctions/Advanced/networkingSecurity';
+import Integrations from '@/navigation/individual/modularized/CloudAndDeployment/CloudServices/ServerlessComputing/AzureFunctions/Advanced/integrations';
+import Architecture from '@/navigation/individual/modularized/CloudAndDeployment/CloudServices/ServerlessComputing/AzureFunctions/Advanced/architecture';
+import CostScaling from '@/navigation/individual/modularized/CloudAndDeployment/CloudServices/ServerlessComputing/AzureFunctions/Advanced/costScaling';
+
 const Advanced: Subpage = {
-  name: "Advanced",
+  name: 'Advanced',
   subpages: [
-    {
-      name: "Performance",
-      subpages: [
-        {
-          name: "Cold Starts & Premium",
-          path: "/azure-functions/advanced/performance/cold-starts-premium"
-        },
-        {
-          name: "Concurrency & Throughput",
-          path: "/azure-functions/advanced/performance/concurrency-throughput"
-        }
-      ]
-    },
-    {
-      name: "Networking & Security",
-      subpages: [
-        {
-          name: "VNet Integration",
-          path: "/azure-functions/advanced/networking-security/vnet-integration"
-        },
-        {
-          name: "Managed Identity & RBAC",
-          path: "/azure-functions/advanced/networking-security/managed-identity-rbac"
-        }
-      ]
-    },
-    {
-      name: "Integrations",
-      subpages: [
-        {
-          name: "API Management",
-          path: "/azure-functions/advanced/integrations/api-management"
-        },
-        {
-          name: "Event Grid & Storage",
-          path: "/azure-functions/advanced/integrations/event-grid-storage"
-        }
-      ]
-    },
-    {
-      name: "Architecture",
-      subpages: [
-        {
-          name: "Durable Functions",
-          path: "/azure-functions/advanced/architecture/durable-functions"
-        },
-        {
-          name: "Retries & Poison Queues",
-          path: "/azure-functions/advanced/architecture/retries-poison-queues"
-        }
-      ]
-    },
-    {
-      name: "Cost & Scaling",
-      subpages: [
-        {
-          name: "Plans & Budgets",
-          path: "/azure-functions/advanced/cost-scaling/plans-budgets"
-        },
-        {
-          name: "Scaling Controls",
-          path: "/azure-functions/advanced/cost-scaling/scaling-controls"
-        }
-      ]
-    }
-  ]
+    Performance,
+    NetworkingSecurity,
+    Integrations,
+    Architecture,
+    CostScaling,
+  ],
 };
 
 export default Advanced;

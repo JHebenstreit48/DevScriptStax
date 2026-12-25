@@ -1,61 +1,18 @@
 import type { Subpage } from '@/types/navigation';
 
+import Fundamentals from '@/navigation/individual/modularized/FrontEnd/CSS/Tools/Postprocessors/PostCSS/Basics/fundamentals';
+import Configuration from '@/navigation/individual/modularized/FrontEnd/CSS/Tools/Postprocessors/PostCSS/Basics/configuration';
+import CorePlugins from '@/navigation/individual/modularized/FrontEnd/CSS/Tools/Postprocessors/PostCSS/Basics/corePlugins';
+import Workflow from '@/navigation/individual/modularized/FrontEnd/CSS/Tools/Postprocessors/PostCSS/Basics/workflow';
+
 const Basics: Subpage = {
-  name: "Basics",
+  name: 'Basics',
   subpages: [
-    {
-      name: "Fundamentals",
-      subpages: [
-        {
-          name: "Introduction",
-          path: "/css/tools/postprocessors/postcss/basics/fundamentals/introduction"
-        },
-        {
-          name: "Install & Setup",
-          path: "/css/tools/postprocessors/postcss/basics/fundamentals/install-and-setup"
-        }
-      ]
-    },
-    {
-      name: "Configuration",
-      subpages: [
-        {
-          name: "postcss.config",
-          path: "/css/tools/postprocessors/postcss/basics/configuration/postcss-config"
-        },
-        {
-          name: "Browserslist & Env",
-          path: "/css/tools/postprocessors/postcss/basics/configuration/browserslist-and-env"
-        }
-      ]
-    },
-    {
-      name: "Core Plugins",
-      subpages: [
-        {
-          name: "Autoprefixer",
-          path: "/css/tools/postprocessors/postcss/basics/core-plugins/autoprefixer"
-        },
-        {
-          name: "preset-env & Nesting",
-          path: "/css/tools/postprocessors/postcss/basics/core-plugins/preset-env-and-nesting"
-        }
-      ]
-    },
-    {
-      name: "Workflow",
-      subpages: [
-        {
-          name: "CLI & Scripts",
-          path: "/css/tools/postprocessors/postcss/basics/workflow/cli-and-scripts"
-        },
-        {
-          name: "Vite & Parcel",
-          path: "/css/tools/postprocessors/postcss/basics/workflow/vite-and-parcel"
-        }
-      ]
-    }
-  ]
+    Fundamentals,
+    Configuration,
+    CorePlugins,
+    Workflow,
+  ],
 };
 
 export default Basics;

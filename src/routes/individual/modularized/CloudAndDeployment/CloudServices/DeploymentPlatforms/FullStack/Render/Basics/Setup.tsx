@@ -11,7 +11,7 @@ const Setup: RouteObject[] = [
     element: <AccountSetupAndFirstDeployment />,
   },
   {
-    path: '/render/basics/setup/custom-domain',
+    path: '/render/basics/setup/custom-domains',
     element: <CustomDomain />,
   },
   {

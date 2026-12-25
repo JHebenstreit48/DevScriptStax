@@ -1,10 +1,10 @@
 import { lazy } from 'react';
 import { RouteObject } from 'react-router-dom';
 
-const ControlDirectivesAndLoops = lazy(() => import('@/pages/mainTabs/FrontEnd/CSS/Tools/Preprocessors/Sass/AdvancedConcepts/ControlDirectivesAndLoops'));
-const OperatorsAndCalculations = lazy(() => import('@/pages/mainTabs/FrontEnd/CSS/Tools/Preprocessors/Sass/AdvancedConcepts/OperatorsAndCalculations'));
-const PartialsAndImports = lazy(() => import('@/pages/mainTabs/FrontEnd/CSS/Tools/Preprocessors/Sass/AdvancedConcepts/PartialsAndImports'));
-const ExtendAndPlaceholder = lazy(() => import('@/pages/mainTabs/FrontEnd/CSS/Tools/Preprocessors/Sass/AdvancedConcepts/ExtendAndPlaceholder'));
+const ControlDirectivesAndLoops = lazy(() => import('@/pages/mainTabs/FrontEnd/CSS/Tools/Preprocessors/Sass/advanced/concepts/ControlDirectivesAndLoops'));
+const OperatorsAndCalculations = lazy(() => import('@/pages/mainTabs/FrontEnd/CSS/Tools/Preprocessors/Sass/advanced/concepts/OperatorsAndCalculations'));
+const PartialsAndImports = lazy(() => import('@/pages/mainTabs/FrontEnd/CSS/Tools/Preprocessors/Sass/basics/syntax/PartialsAndImports'));
+const ExtendAndPlaceholder = lazy(() => import('@/pages/mainTabs/FrontEnd/CSS/Tools/Preprocessors/Sass/advanced/concepts/ExtendAndPlaceholder'));
 
 const AdvancedConcepts: RouteObject[] = [
   {
@@ -16,7 +16,7 @@ const AdvancedConcepts: RouteObject[] = [
     element: <OperatorsAndCalculations />,
   },
   {
-    path: '/css/tools/preprocessors/sass/advanced/partials-imports',
+    path: '/css/tools/preprocessors/sass/syntax/partials-imports',
     element: <PartialsAndImports />,
   },
   {

@@ -1,87 +1,22 @@
 import type { Subpage } from '@/types/navigation';
 
+import FunctionsEdge from '@/navigation/individual/modularized/CloudAndDeployment/CloudServices/DeploymentPlatforms/FrontEnd/Vercel/Advanced/functionsEdge';
+import Performance from '@/navigation/individual/modularized/CloudAndDeployment/CloudServices/DeploymentPlatforms/FrontEnd/Vercel/Advanced/performance';
+import Monorepos from '@/navigation/individual/modularized/CloudAndDeployment/CloudServices/DeploymentPlatforms/FrontEnd/Vercel/Advanced/monorepos';
+import Workflows from '@/navigation/individual/modularized/CloudAndDeployment/CloudServices/DeploymentPlatforms/FrontEnd/Vercel/Advanced/workflows';
+import Security from '@/navigation/individual/modularized/CloudAndDeployment/CloudServices/DeploymentPlatforms/FrontEnd/Vercel/Advanced/security';
+import TeamsSSO from '@/navigation/individual/modularized/CloudAndDeployment/CloudServices/DeploymentPlatforms/FrontEnd/Vercel/Advanced/teamsSSO';
+
 const Advanced: Subpage = {
-  name: "Advanced",
+  name: 'Advanced',
   subpages: [
-    {
-      name: "Functions & Edge",
-      subpages: [
-        {
-          name: "Edge Functions",
-          path: "/vercel/advanced/functions-edge/edge-functions"
-        },
-        {
-          name: "Serverless Functions",
-          path: "/vercel/advanced/functions-edge/serverless-functions"
-        }
-      ]
-    },
-    {
-      name: "Performance",
-      subpages: [
-        {
-          name: "Image Optimization",
-          path: "/vercel/advanced/performance/image-optimization"
-        },
-        {
-          name: "Caching Strategies",
-          path: "/vercel/advanced/performance/caching-strategies"
-        }
-      ]
-    },
-    {
-      name: "Monorepos",
-      subpages: [
-        {
-          name: "Repo Layouts",
-          path: "/vercel/advanced/monorepos/repo-layouts"
-        },
-        {
-          name: "Turborepo",
-          path: "/vercel/advanced/monorepos/turborepo"
-        }
-      ]
-    },
-    {
-      name: "Workflows",
-      subpages: [
-        {
-          name: "Deploy Hooks",
-          path: "/vercel/advanced/workflows/deploy-hooks"
-        },
-        {
-          name: "Git Integrations",
-          path: "/vercel/advanced/workflows/git-integrations"
-        }
-      ]
-    },
-    {
-      name: "Security",
-      subpages: [
-        {
-          name: "Security Headers & CSP",
-          path: "/vercel/advanced/security/security-headers-csp"
-        },
-        {
-          name: "Protected Routes",
-          path: "/vercel/advanced/security/protected-routes"
-        }
-      ]
-    },
-    {
-      name: "Teams & SSO",
-      subpages: [
-        {
-          name: "Teams & Roles",
-          path: "/vercel/advanced/teams-sso/teams-roles"
-        },
-        {
-          name: "Audit & SSO",
-          path: "/vercel/advanced/teams-sso/audit-sso"
-        }
-      ]
-    }
-  ]
+    FunctionsEdge,
+    Performance,
+    Monorepos,
+    Workflows,
+    Security,
+    TeamsSSO,
+  ],
 };
 
 export default Advanced;

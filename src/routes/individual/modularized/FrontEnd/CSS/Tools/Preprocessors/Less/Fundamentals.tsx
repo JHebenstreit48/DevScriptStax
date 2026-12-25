@@ -1,10 +1,10 @@
 import { lazy } from 'react';
 import { RouteObject } from 'react-router-dom';
 
-const Introduction = lazy(() => import('@/pages/mainTabs/FrontEnd/CSS/Tools/Preprocessors/Less/Fundamentals/Introduction'));
-const SyntaxAndBasics = lazy(() => import('@/pages/mainTabs/FrontEnd/CSS/Tools/Preprocessors/Less/Fundamentals/SyntaxAndBasics'));
-const VariablesAndNesting = lazy(() => import('@/pages/mainTabs/FrontEnd/CSS/Tools/Preprocessors/Less/Fundamentals/VariablesAndNesting'));
-const MixinsAndFunctions = lazy(() => import('@/pages/mainTabs/FrontEnd/CSS/Tools/Preprocessors/Less/Fundamentals/MixinsAndFunctions'));
+const Introduction = lazy(() => import('@/pages/mainTabs/FrontEnd/CSS/Tools/Preprocessors/Less/basics/fundamentals/Introduction'));
+const SyntaxAndBasics = lazy(() => import('@/pages/mainTabs/FrontEnd/CSS/Tools/Preprocessors/Less/basics/fundamentals/SyntaxAndBasics'));
+const VariablesAndNesting = lazy(() => import('@/pages/mainTabs/FrontEnd/CSS/Tools/Preprocessors/Less/basics/coreFeatures/VariablesAndNesting'));
+const MixinsAndFunctions = lazy(() => import('@/pages/mainTabs/FrontEnd/CSS/Tools/Preprocessors/Less/basics/coreFeatures/MixinsAndFunctions'));
 
 const Fundamentals: RouteObject[] = [
   {
@@ -16,11 +16,11 @@ const Fundamentals: RouteObject[] = [
     element: <SyntaxAndBasics />,
   },
   {
-    path: '/css/tools/preprocessors/less/fundamentals/variables-nesting',
+    path: '/css/tools/preprocessors/less/core-features/variables-nesting',
     element: <VariablesAndNesting />,
   },
   {
-    path: '/css/tools/preprocessors/less/fundamentals/mixins-functions',
+    path: '/css/tools/preprocessors/less/core-features/mixins-functions',
     element: <MixinsAndFunctions />,
   },
 ];

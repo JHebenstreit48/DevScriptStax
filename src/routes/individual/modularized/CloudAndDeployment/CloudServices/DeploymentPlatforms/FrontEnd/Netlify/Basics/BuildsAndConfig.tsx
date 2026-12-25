@@ -6,11 +6,11 @@ const EnvVarsAndSecrets = lazy(() => import('@/pages/mainTabs/CloudAndDeployment
 
 const BuildsAndConfig: RouteObject[] = [
   {
-    path: '/netlify/basics/builds-config/build-settings',
+    path: '/cloud-services/deployment/front-end/netlify/basics/builds-config/build-settings',
     element: <BuildSettings />,
   },
   {
-    path: '/netlify/basics/builds-config/env-vars-secrets',
+    path: '/cloud-services/deployment/front-end/netlify/basics/builds-config/env-vars-secrets',
     element: <EnvVarsAndSecrets />,
   },
 ];

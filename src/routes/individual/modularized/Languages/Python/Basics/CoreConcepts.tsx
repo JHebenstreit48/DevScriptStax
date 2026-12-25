@@ -7,15 +7,15 @@ const OOP = lazy(() => import('@/pages/mainTabs/Languages/Python/Basics/CoreConc
 
 const CoreConcepts: RouteObject[] = [
   {
-    path: '/python/basics/core-concepts/variables-and-types',
+    path: '/languages/python/basics/core-concepts/variables-and-types',
     element: <VariablesAndTypes />,
   },
   {
-    path: '/python/basics/core-concepts/functions-and-modules',
+    path: '/languages/python/basics/core-concepts/functions-and-modules',
     element: <FunctionsAndModules />,
   },
   {
-    path: '/python/basics/core-concepts/oop',
+    path: '/languages/python/basics/core-concepts/oop',
     element: <OOP />,
   },
 ];

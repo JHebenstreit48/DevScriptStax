@@ -8,19 +8,19 @@ const FixturesAndPlugins = lazy(() => import('@/pages/mainTabs/toolsAndTesting/T
 
 const ProjectStructure: RouteObject[] = [
   {
-    path: '/testing/e2e/cypress/basics/project-structure/structure',
+    path: '/e2e/cypress/basics/project-structure/structure',
     element: <Structure />,
   },
   {
-    path: '/testing/e2e/cypress/basics/project-structure/cli-config',
+    path: '/e2e/cypress/basics/project-structure/cli-config',
     element: <CypressCLIAndConfiguration />,
   },
   {
-    path: '/testing/e2e/cypress/basics/project-structure/file-patterns',
+    path: '/e2e/cypress/basics/project-structure/file-patterns',
     element: <TestFilePatterns />,
   },
   {
-    path: '/testing/e2e/cypress/basics/project-structure/fixtures-plugins',
+    path: '/e2e/cypress/basics/project-structure/fixtures-plugins',
     element: <FixturesAndPlugins />,
   },
 ];

@@ -1,47 +1,14 @@
 import type { Subpage } from '@/types/navigation';
 
+import Fundamentals from '@/navigation/individual/modularized/BackEnd/WebServers/Apache/Basics/fundamentals';
+import Configuration from '@/navigation/individual/modularized/BackEnd/WebServers/Apache/Basics/configuration';
+
 const Basics: Subpage = {
-  name: "Basics",
+  name: 'Basics',
   subpages: [
-    {
-      name: "Fundamentals",
-      subpages: [
-        {
-          name: "Introduction",
-          path: "/apache/basics/fundamentals/introduction"
-        },
-        {
-          name: "How Apache Works",
-          path: "/apache/basics/fundamentals/how-apache-works"
-        },
-        {
-          name: "Apache vs Nginx",
-          path: "/apache/basics/fundamentals/apache-vs-nginx"
-        },
-        {
-          name: "Common Use Cases",
-          path: "/apache/basics/fundamentals/common-use-cases"
-        }
-      ]
-    },
-    {
-      name: "Configuration",
-      subpages: [
-        {
-          name: "Basic Configuration",
-          path: "/apache/basics/configuration/basic-configuration"
-        },
-        {
-          name: "Virtual Hosts",
-          path: "/apache/basics/configuration/virtual-hosts"
-        },
-        {
-          name: ".htaccess Guide",
-          path: "/apache/basics/configuration/htaccess-guide"
-        }
-      ]
-    }
-  ]
+    Fundamentals,
+    Configuration,
+  ],
 };
 
 export default Basics;

@@ -1,74 +1,20 @@
 import type { Subpage } from '@/types/navigation';
 
+import FixturesLifecycle from '@/navigation/individual/modularized/toolsAndTesting/Testing/Unit/PHPUnit/Advanced/fixturesLifecycle';
+import CoverageQuality from '@/navigation/individual/modularized/toolsAndTesting/Testing/Unit/PHPUnit/Advanced/coverageQuality';
+import CIDebug from '@/navigation/individual/modularized/toolsAndTesting/Testing/Unit/PHPUnit/Advanced/ciDebug';
+import Frameworks from '@/navigation/individual/modularized/toolsAndTesting/Testing/Unit/PHPUnit/Advanced/frameworks';
+import Patterns from '@/navigation/individual/modularized/toolsAndTesting/Testing/Unit/PHPUnit/Advanced/patterns';
+
 const Advanced: Subpage = {
-  name: "Advanced",
+  name: 'Advanced',
   subpages: [
-    {
-      name: "Fixtures & Lifecycle",
-      subpages: [
-        {
-          name: "setUp/tearDown",
-          path: "/testing/unit/phpunit/advanced/fixtures-lifecycle/setup-teardown"
-        },
-        {
-          name: "TestCase Patterns",
-          path: "/testing/unit/phpunit/advanced/fixtures-lifecycle/testcase-patterns"
-        }
-      ]
-    },
-    {
-      name: "Coverage & Quality",
-      subpages: [
-        {
-          name: "Code Coverage",
-          path: "/testing/unit/phpunit/advanced/coverage-quality/code-coverage"
-        },
-        {
-          name: "Risky & Incomplete",
-          path: "/testing/unit/phpunit/advanced/coverage-quality/risky-incomplete"
-        }
-      ]
-    },
-    {
-      name: "CI & Debug",
-      subpages: [
-        {
-          name: "CI Integration",
-          path: "/testing/unit/phpunit/advanced/ci-debug/ci-integration"
-        },
-        {
-          name: "Debugging",
-          path: "/testing/unit/phpunit/advanced/ci-debug/debugging"
-        }
-      ]
-    },
-    {
-      name: "Frameworks",
-      subpages: [
-        {
-          name: "Laravel Integration",
-          path: "/testing/unit/phpunit/advanced/frameworks/laravel"
-        },
-        {
-          name: "Symfony Integration",
-          path: "/testing/unit/phpunit/advanced/frameworks/symfony"
-        }
-      ]
-    },
-    {
-      name: "Patterns",
-      subpages: [
-        {
-          name: "Best Practices",
-          path: "/testing/unit/phpunit/advanced/patterns/best-practices"
-        },
-        {
-          name: "Test Organization",
-          path: "/testing/unit/phpunit/advanced/patterns/test-organization"
-        }
-      ]
-    }
-  ]
+    FixturesLifecycle,
+    CoverageQuality,
+    CIDebug,
+    Frameworks,
+    Patterns,
+  ],
 };
 
 export default Advanced;

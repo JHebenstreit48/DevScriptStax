@@ -6,11 +6,11 @@ const IdentityBasics = lazy(() => import('@/pages/mainTabs/CloudAndDeployment/Cl
 
 const FormsAndIdentity: RouteObject[] = [
   {
-    path: '/netlify/basics/forms-identity/forms-basics',
+    path: '/cloud-services/deployment/front-end/netlify/basics/forms-identity/forms-basics',
     element: <FormsBasics />,
   },
   {
-    path: '/netlify/basics/forms-identity/identity-basics',
+    path: '/cloud-services/deployment/front-end/netlify/basics/forms-identity/identity-basics',
     element: <IdentityBasics />,
   },
 ];

@@ -1,86 +1,20 @@
 import type { Subpage } from '@/types/navigation';
 
+import Fundamentals from '@/navigation/individual/modularized/BackEnd/Frameworks/Flask/Basics/fundamentals';
+import Routing from '@/navigation/individual/modularized/BackEnd/Frameworks/Flask/Basics/routing';
+import MiddlewareHooks from '@/navigation/individual/modularized/BackEnd/Frameworks/Flask/Basics/middlewareHooks';
+import DataForms from '@/navigation/individual/modularized/BackEnd/Frameworks/Flask/Basics/dataForms';
+import TemplatesStatic from '@/navigation/individual/modularized/BackEnd/Frameworks/Flask/Basics/templatesStatic';
+
 const Basics: Subpage = {
-  name: "Basics",
+  name: 'Basics',
   subpages: [
-    {
-      name: "Fundamentals",
-      subpages: [
-        {
-          name: "Overview",
-          path: '/frameworks/flask/basics/fundamentals/overview'
-        },
-        {
-          name: "Install & Setup",
-          path: '/frameworks/flask/basics/fundamentals/install-setup'
-        },
-        {
-          name: "App Structure",
-          path: '/frameworks/flask/basics/fundamentals/app-structure'
-        },
-        {
-          name: "App Factory",
-          path: '/frameworks/flask/basics/fundamentals/app-factory'
-        }
-      ]
-    },
-    {
-      name: "Routing",
-      subpages: [
-        {
-          name: "Basics",
-          path: '/frameworks/flask/basics/routing/basics'
-        },
-        {
-          name: "Dynamic Routes",
-          path: '/frameworks/flask/basics/routing/dynamic-routes'
-        },
-        {
-          name: "Error Handling",
-          path: '/frameworks/flask/basics/routing/error-handling'
-        }
-      ]
-    },
-    {
-      name: "Middleware & Hooks",
-      subpages: [
-        {
-          name: "Request Hooks",
-          path: '/frameworks/flask/basics/middleware-hooks/request-hooks'
-        },
-        {
-          name: "WSGI Middleware",
-          path: '/frameworks/flask/basics/middleware-hooks/wsgi-middleware'
-        }
-      ]
-    },
-    {
-      name: "Data & Forms",
-      subpages: [
-        {
-          name: "JSON & Form Data",
-          path: '/frameworks/flask/basics/data-forms/json-form-data'
-        },
-        {
-          name: "File Uploads",
-          path: '/frameworks/flask/basics/data-forms/file-uploads'
-        }
-      ]
-    },
-    {
-      name: "Templates & Static",
-      subpages: [
-        {
-          name: "Jinja2",
-          path: '/frameworks/flask/basics/templates-static/jinja2'
-        },
-        {
-          name: "Static Files",
-          path: '/frameworks/flask/basics/templates-static/static-files'
-        }
-      ]
-    }
-  ]
+    Fundamentals,
+    Routing,
+    MiddlewareHooks,
+    DataForms,
+    TemplatesStatic,
+  ],
 };
 
 export default Basics;

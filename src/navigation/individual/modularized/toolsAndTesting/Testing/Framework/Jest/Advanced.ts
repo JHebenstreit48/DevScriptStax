@@ -1,74 +1,20 @@
 import type { Subpage } from '@/types/navigation';
 
+import SnapshotsPatterns from '@/navigation/individual/modularized/toolsAndTesting/Testing/Framework/Jest/Advanced/snapshotsPatterns';
+import CoveragePerf from '@/navigation/individual/modularized/toolsAndTesting/Testing/Framework/Jest/Advanced/coveragePerf';
+import CIDebug from '@/navigation/individual/modularized/toolsAndTesting/Testing/Framework/Jest/Advanced/ciDebug';
+import Frameworks from '@/navigation/individual/modularized/toolsAndTesting/Testing/Framework/Jest/Advanced/frameworks';
+import ModulesTransforms from '@/navigation/individual/modularized/toolsAndTesting/Testing/Framework/Jest/Advanced/modulesTransforms';
+
 const Advanced: Subpage = {
-  name: "Advanced",
+  name: 'Advanced',
   subpages: [
-    {
-      name: "Snapshots & Patterns",
-      subpages: [
-        {
-          name: "Snapshot Testing",
-          path: "/testing/framework/jest/advanced/snapshots-patterns/snapshot-testing"
-        },
-        {
-          name: "Best Practices",
-          path: "/testing/framework/jest/advanced/snapshots-patterns/best-practices"
-        }
-      ]
-    },
-    {
-      name: "Coverage & Perf",
-      subpages: [
-        {
-          name: "Code Coverage",
-          path: "/testing/framework/jest/advanced/coverage-perf/code-coverage"
-        },
-        {
-          name: "Performance",
-          path: "/testing/framework/jest/advanced/coverage-perf/performance"
-        }
-      ]
-    },
-    {
-      name: "CI & Debug",
-      subpages: [
-        {
-          name: "CI Integration",
-          path: "/testing/framework/jest/advanced/ci-debug/ci-integration"
-        },
-        {
-          name: "Debugging",
-          path: "/testing/framework/jest/advanced/ci-debug/debugging"
-        }
-      ]
-    },
-    {
-      name: "Frameworks",
-      subpages: [
-        {
-          name: "React Testing Library",
-          path: "/testing/framework/jest/advanced/frameworks/react-testing-library"
-        },
-        {
-          name: "Next.js Config",
-          path: "/testing/framework/jest/advanced/frameworks/nextjs-config"
-        }
-      ]
-    },
-    {
-      name: "Modules & Transforms",
-      subpages: [
-        {
-          name: "ESM vs CJS",
-          path: "/testing/framework/jest/advanced/modules-transforms/esm-vs-cjs"
-        },
-        {
-          name: "Module Mappers",
-          path: "/testing/framework/jest/advanced/modules-transforms/module-mappers"
-        }
-      ]
-    }
-  ]
+    SnapshotsPatterns,
+    CoveragePerf,
+    CIDebug,
+    Frameworks,
+    ModulesTransforms,
+  ],
 };
 
 export default Advanced;

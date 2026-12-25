@@ -1,69 +1,18 @@
 import type { Subpage } from '@/types/navigation';
 
+import Fundamentals from '@/navigation/individual/modularized/FrontEnd/Redux/Basics/fundamentals';
+import ReactIntegration from '@/navigation/individual/modularized/FrontEnd/Redux/Basics/reactIntegration';
+import StateReducers from '@/navigation/individual/modularized/FrontEnd/Redux/Basics/stateReducers';
+import StoreSetup from '@/navigation/individual/modularized/FrontEnd/Redux/Basics/storeSetup';
+
 const Basics: Subpage = {
-  name: "Basics",
+  name: 'Basics',
   subpages: [
-    {
-      name: "Fundamentals",
-      subpages: [
-        {
-          name: "Introduction",
-          path: "/redux/basics/fundamentals/introduction"
-        },
-        {
-          name: "Core Concepts",
-          path: "/redux/basics/fundamentals/core-concepts"
-        },
-        {
-          name: "Data Flow",
-          path: "/redux/basics/fundamentals/data-flow"
-        }
-      ]
-    },
-    {
-      name: "React Integration",
-      subpages: [
-        {
-          name: "Provider & Store",
-          path: "/redux/basics/react-integration/provider-and-store"
-        },
-        {
-          name: "Hooks (useSelector/useDispatch)",
-          path: "/redux/basics/react-integration/hooks"
-        },
-        {
-          name: "connect (legacy)",
-          path: "/redux/basics/react-integration/connect-legacy"
-        }
-      ]
-    },
-    {
-      name: "State & Reducers",
-      subpages: [
-        {
-          name: "Actions & Reducers",
-          path: "/redux/basics/state-reducers/actions-and-reducers"
-        },
-        {
-          name: "Immutability Basics",
-          path: "/redux/basics/state-reducers/immutability-basics"
-        }
-      ]
-    },
-    {
-      name: "Store Setup",
-      subpages: [
-        {
-          name: "configureStore",
-          path: "/redux/basics/store-setup/configure-store"
-        },
-        {
-          name: "Slices (createSlice)",
-          path: "/redux/basics/store-setup/slices"
-        }
-      ]
-    }
-  ]
+    Fundamentals,
+    ReactIntegration,
+    StateReducers,
+    StoreSetup,
+  ],
 };
 
 export default Basics;
