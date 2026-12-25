@@ -67,6 +67,13 @@ function printRoutes({ links, chains, breaks, mixed, empty }: ReturnType<typeof 
   );
 }
 
+/** Say plainly whether anything is left to do */
+function printResult(links: ReturnType<typeof checkRoutes>['links']) {
+  const left = links.filter((l) => l.status !== 'opens').length;
+  if (left) console.log(`\nNOT FINISHED: ${left} menu links do not open a page yet.`);
+  else console.log('\nFINISHED: every menu link opens a page.');
+}
+
 async function main() {
   const { within } = parseArgs(process.argv.slice(2));
   console.log(`Checking: ${within ?? 'everything'}  (read only, nothing is changed)`);
@@ -77,6 +84,7 @@ async function main() {
   await printNav(within);
   printPages(within);
   printRoutes(routes);
+  printResult(routes.links);
 }
 
 main();

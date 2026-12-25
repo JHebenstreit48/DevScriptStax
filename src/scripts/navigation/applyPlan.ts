@@ -11,11 +11,13 @@ function currentMenu(): string {
   return execSync(PRINT_MENU, { encoding: 'utf8', maxBuffer: 50 * 1024 * 1024 });
 }
 
+const isIdentical = (before: string, after: string) => before === after;
+
 /**
- * Write the files, then check that the menu is exactly the same as before.
- * If anything changed or broke, put every file back.
+ * Write the files, then check that the menu is what it should be: the same as before,
+ * unless told to compare it another way. If not, put every file back.
  */
-export function applyPlan(files: PlannedFile[]): boolean {
+export function applyPlan(files: PlannedFile[], isCorrect = isIdentical): boolean {
   const before = currentMenu();
   const backups = files.map(({ file }) => ({
     file,
@@ -31,7 +33,7 @@ export function applyPlan(files: PlannedFile[]): boolean {
 
   try {
     for (const { file, content } of files) writeText(file, content);
-    if (currentMenu() === before) return true;
+    if (isCorrect(before, currentMenu())) return true;
   } catch (error) {
     console.error(error instanceof Error ? error.message : error);
   }

@@ -37,7 +37,12 @@ export function learnFolders(leaves: NavLeaf[], routes: Map<string, IndexedRoute
 
     // Skip pages that are nested differently than the menu. movePages.ts moves those.
     let dir = path.dirname(page);
-    if (depth(dir) !== depth(path.dirname(derive(leaf).pageFsPath))) continue;
+    const { pageFsPath, sectionFolder, topicFolder } = derive(leaf);
+    if (depth(dir) !== depth(path.dirname(pageFsPath))) continue;
+
+    // Skip links that open a page from another topic
+    const topicDir = path.join(pagesRoot, sectionFolder, topicFolder);
+    if (!loose(dir).startsWith(loose(topicDir))) continue;
 
     // Walk up from the page's group, but stop at the topic
     for (let n = leaf.crumbs.length - 1; n > 2; n--) {

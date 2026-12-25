@@ -15,9 +15,15 @@ export async function loadNotes(): Promise<string[]> {
   }
 }
 
+/** The subject of a note is everything before Basics or Advanced: "BackEnd/Databases/MySQL" */
+function subjectOf(parts: string[]): string {
+  const level = parts.findIndex((p) => ['basics', 'intermediate', 'advanced'].includes(p));
+  return parts.slice(0, level > 0 ? level : -1).join('/');
+}
+
 /**
  * Find the finished note for a page, even if its folder is named a little differently.
- * The tab, topic, and note name must match, and there can only be one match.
+ * The subject and the note name must match, and there can only be one match.
  */
 export function findNote(notes: string[], pagePath: string): string | undefined {
   const want = looseParts(pagePath);
@@ -27,8 +33,7 @@ export function findNote(notes: string[], pagePath: string): string | undefined 
 
   const similar = notes.filter((n) => {
     const parts = looseParts(n);
-    const sameStart = parts[0] === want[0] && parts[1] === want[1];
-    return sameStart && parts.at(-1) === want.at(-1);
+    return subjectOf(parts) === subjectOf(want) && parts.at(-1) === want.at(-1);
   });
   const isCommonName = ['introduction', 'overview', 'basics'].includes(want.at(-1)!);
   return similar.length === 1 && !isCommonName ? similar[0] : undefined;

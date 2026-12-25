@@ -37,16 +37,10 @@ async function main() {
   );
 
   const planned: PlannedPage[] = [];
-  const waiting: string[] = [];
 
   for (const { leaf, pageFsPath } of links) {
     const page = missing.has(leaf.urlPath) ? planPage(leaf, pageFsPath, notes) : null;
-    if (!page) continue;
-
-    // Glossary stays simple: no page until its note is written
-    const isGlossary = leaf.crumbs[0].startsWith('Glossary');
-    if (isGlossary && !page.hasNote) waiting.push(leaf.urlPath);
-    else planned.push(page);
+    if (page) planned.push(page);
   }
 
   const moves = planMoves(links, routes);
@@ -66,7 +60,6 @@ async function main() {
   console.log(`New pages: ${planned.filter((p) => p.isNew).length}`);
   console.log(`Empty pages to fill in: ${planned.filter((p) => !p.isNew).length}`);
   console.log(`Empty folders to remove: ${emptyFolders.length}`);
-  if (waiting.length) console.log(`Glossary pages waiting for a note: ${waiting.length}`);
 
   if (dryRun) return console.log('\nPreview only. Nothing was changed.');
 

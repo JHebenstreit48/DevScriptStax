@@ -11,7 +11,7 @@ export type PlannedFile = { file: string; content: string; isNew: boolean };
 
 const src = path.join(process.cwd(), 'src');
 
-function toImportPath(file: string): string {
+export function toImportPath(file: string): string {
   const rel = path.relative(src, file).replace(/\\/g, '/');
   return `@/${rel.replace(/\.ts$/, '')}`;
 }

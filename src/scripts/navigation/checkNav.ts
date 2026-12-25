@@ -1,3 +1,4 @@
+import { isEmptyMenu } from '@/scripts/navigation/fillEmpty';
 import { inlineGroups, readNavFile } from '@/scripts/navigation/navFile';
 import { allNavFiles, relNav, scopePath } from '@/scripts/navigation/navPaths';
 import { inScope } from '@/scripts/shared/utils/scope';
@@ -6,7 +7,7 @@ export type NavCheck = {
   split: string[]; // finished: every group has its own file
   partly: string[]; // some groups moved out, some still inside
   notSplit: string[]; // every group is still inside
-  unfinished: string[]; // empty, or started but has no export
+  unfinished: string[]; // empty, or has no links in it yet
   unused: string[]; // nothing imports it, so it is not in the menu
 };
 
@@ -21,7 +22,7 @@ export async function checkNav(within?: string): Promise<NavCheck> {
     nav?.imported.forEach((i) => importedFiles.add(i.file));
     if (!inScope(scopePath(file), within)) continue;
 
-    if (!nav) {
+    if (!nav || isEmptyMenu(nav)) {
       result.unfinished.push(relNav(file));
       continue;
     }
